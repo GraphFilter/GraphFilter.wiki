@@ -7,5 +7,7 @@ The main objective is to filter graphs by conditions given by the user, with a v
 
 ## Features
 
-## Getting started
-Here's a quick guide to start to using Graph Filter.
+## Technologies
+## Programming Language
+## Libraries
+## IDE
