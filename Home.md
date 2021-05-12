@@ -3,6 +3,8 @@ Graph Filter is a program with tools that help the study of Graph Theory and Gra
 
 The main objective is to filter graphs by conditions the user gives, with a visualization of the filtered graphs and does not require any code.
 
+This program is the result of the Scientific Initiation project of Lavínia Beghini, supervised by professor Átila A. Jones, financed by the [Instituto Federal Sudeste de Minas Gerais - Juiz de Fora](https://www.ifsudestemg.edu.br/juizdefora).
+
 ## Development
 This project is an upgrade of another project that was primarily made in C#, also named [GraphFilter](https://github.com/GraphFilter/GraphFilter-Deprecated)
 
