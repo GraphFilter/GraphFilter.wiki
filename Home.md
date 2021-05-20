@@ -49,7 +49,7 @@ They can be used in the writing of (in)equations or after filtering, to study th
 |     Maximum degree                   |     Density                        |                                |
 
 ### Operations
-To construct the in(equations) the user can calculate the numeric invariants not only in the graph, but can also use the **line graph** and **complement** operations.
+To build the in(equations) the user can calculate the numeric invariants not only in the graph, but can also use the **line graph** and **complement** operations.
 Reinforcing that you can still use several usual functions in mathematics: floor, ceiling, trigonometric functions, module, and others.
 
 ### Boolean Invariants
