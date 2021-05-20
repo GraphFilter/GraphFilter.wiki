@@ -27,6 +27,52 @@ The project already had a software interface, and in C# is easy to build because
 ### Screen Mocks
 Now, able to re-implement the software interface and upgrade the project, we used Balsamiq to mock up the screens that we were going to base. It was important to mock up the screen before actually coding it, because we could discuss if a screen was a good solution and would avoid wasting time undoing everything in case the idea turned up to be bad. It saved us a lot of time.
 
+## Invariants
+Here we will list all the invariants already inserted in the project, with the respective library used for implementation.
+
+### Numeric Invariants
+They can be used in the writing of (in)equations or after filtering, to study the output graphs.
+
+|     Estrutural                       |     Estrutural                     |     Espectral                  |
+|--------------------------------------|------------------------------------|--------------------------------|
+|     Chromatic number                 |     Average degree                 |     Largest   A-eigenvalue     |
+|     Number of   vertices             |     Vertex cover number            |     Largest   L-eigenvalue     |
+|     Number of edges                  |     Diameter                       |     Largest   Q-eigenvalue     |
+|     Clique number                    |     Radius                         |     Largest   D-eigenvalue     |
+|     Independence   number            |     Algebraic   connectivity       |                                |
+|     Total domination   number        |     Vertex   connectivity          |                                |
+|     Domination number                |     Edge connectivity              |                                |
+|     Connected   domination number    |     Wiener index                   |                                |
+|     Matching number                  |     Estrada index                  |                                |
+|     Number of   components           |     Nullity                        |                                |
+|     Degree regularity                |     Number of   spanning trees     |                                |
+|     Maximum degree                   |     Density                        |                                |
+|     Minimum degree                   |                                    |                                |
+
+### Boolean Invariants
+They can be used in the conditions or after filtering, to study the output graphs.
+
+|     Estrutural            |     Espectral                           |
+|---------------------------|-----------------------------------------|
+|     Planar                |     Some A-eigenvalue integer           |
+|     Connected             |     Some L-eigenvalue integer           |
+|     Biconnected           |     Some Q-eigenvalue integer           |
+|     Bipartite             |     Some D-eigenvalue integer           |
+|     Eulerian              |     A-integral                          |
+|     Chordal               |     L-integral                          |
+|     Triangle-free         |     Q-integral                          |
+|     Regular               |     D-integral                          |
+|     Claw-free             |     Largest A-eigenvalue is integer     |
+|     Tree                  |     Largest L-eigenvalue is integer     |
+|     Self-complementary    |     Largest Q-eigenvalue is integer     |
+|     Cubic                 |     Largest D-eigenvalue is integer     |
+|     Minimum degree        |                                         |
+
+### Other Invariants
+They are invariants that are neither numeric nor boolean, but can be used to study the graphs returned in the filtering.
+
+
+
 ## Technologies
 This section is to summarize the most important technologies we used in the project
 
