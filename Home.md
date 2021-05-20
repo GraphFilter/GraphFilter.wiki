@@ -39,15 +39,14 @@ They can be used in the writing of (in)equations or after filtering, to study th
 |     Number of   vertices             |     Vertex cover number            |     Largest   L-eigenvalue     |
 |     Number of edges                  |     Diameter                       |     Largest   Q-eigenvalue     |
 |     Clique number                    |     Radius                         |     Largest   D-eigenvalue     |
-|     Independence   number            |     Algebraic   connectivity       |                                |
+|     Independence   number            |     Number of   components         |     Algebraic   connectivity   |
 |     Total domination   number        |     Vertex   connectivity          |                                |
 |     Domination number                |     Edge connectivity              |                                |
 |     Connected   domination number    |     Wiener index                   |                                |
 |     Matching number                  |     Estrada index                  |                                |
-|     Number of   components           |     Nullity                        |                                |
+|     Minimum degree                   |     Nullity                        |                                |
 |     Degree regularity                |     Number of   spanning trees     |                                |
 |     Maximum degree                   |     Density                        |                                |
-|     Minimum degree                   |                                    |                                |
 
 ### Boolean Invariants
 They can be used in the conditions or after filtering, to study the output graphs.
