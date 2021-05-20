@@ -27,8 +27,8 @@ The project already had a software interface, and in C# is easy to build because
 ### Screen Mocks
 Now, able to re-implement the software interface and upgrade the project, we used Balsamiq to mock up the screens that we were going to base. It was important to mock up the screen before actually coding it, because we could discuss if a screen was a good solution and would avoid wasting time undoing everything in case the idea turned up to be bad. It saved us a lot of time.
 
-## Invariants
-Here we list all the invariants already inserted in the project, with the respective library used for implementation.
+## Operations and Invariants
+Here we list all the graph operations and invariants already inserted in the project, with the respective library used for implementation.
 
 ### Numeric Invariants
 They can be used in the writing of (in)equations or after filtering, to study the output graphs.
@@ -47,6 +47,10 @@ They can be used in the writing of (in)equations or after filtering, to study th
 |     Minimum degree                   |     Nullity                        |                                |
 |     Degree regularity                |     Number of   spanning trees     |                                |
 |     Maximum degree                   |     Density                        |                                |
+
+### Operations
+To construct the in(equations) the user can calculate the numeric invariants not only in the graph, but can also use the **line graph** and **complement** operations.
+Reinforcing that you can still use several usual functions in mathematics: floor, ceiling, trigonometric functions, module, and others.
 
 ### Boolean Invariants
 They can be used in the conditions or after filtering, to study the output graphs.
