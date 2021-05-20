@@ -52,7 +52,7 @@ They can be used in the writing of (in)equations or after filtering, to study th
 ### Boolean Invariants
 They can be used in the conditions or after filtering, to study the output graphs.
 
-|     Estrutural            |     Espectral                           |
+|     Structural            |     Spectral                            |
 |---------------------------|-----------------------------------------|
 |     Planar                |     Some A-eigenvalue integer           |
 |     Connected             |     Some L-eigenvalue integer           |
