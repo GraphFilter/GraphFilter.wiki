@@ -65,7 +65,6 @@ They can be used in the conditions or after filtering, to study the output graph
 |     Tree                  |     Largest L-eigenvalue is integer     |
 |     Self-complementary    |     Largest Q-eigenvalue is integer     |
 |     Cubic                 |     Largest D-eigenvalue is integer     |
-|     Minimum degree        |                                         |
 
 ### Other Invariants
 They are invariants that are neither numeric nor boolean, but can be used to study the graphs returned in the filtering.
