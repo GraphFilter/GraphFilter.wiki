@@ -28,7 +28,7 @@ The project already had a software interface, and in C# is easy to build because
 Now, able to re-implement the software interface and upgrade the project, we used Balsamiq to mock up the screens that we were going to base. It was important to mock up the screen before actually coding it, because we could discuss if a screen was a good solution and would avoid wasting time undoing everything in case the idea turned up to be bad. It saved us a lot of time.
 
 ## Invariants
-Here we will list all the invariants already inserted in the project, with the respective library used for implementation.
+Here we list all the invariants already inserted in the project, with the respective library used for implementation.
 
 ### Numeric Invariants
 They can be used in the writing of (in)equations or after filtering, to study the output graphs.
