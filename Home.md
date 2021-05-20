@@ -33,7 +33,7 @@ Here we will list all the invariants already inserted in the project, with the r
 ### Numeric Invariants
 They can be used in the writing of (in)equations or after filtering, to study the output graphs.
 
-|     Estrutural                       |     Estrutural                     |     Espectral                  |
+|     Structural                       |     Structural                     |     Spectral                  |
 |--------------------------------------|------------------------------------|--------------------------------|
 |     Chromatic number                 |     Average degree                 |     Largest   A-eigenvalue     |
 |     Number of   vertices             |     Vertex cover number            |     Largest   L-eigenvalue     |
@@ -71,7 +71,16 @@ They can be used in the conditions or after filtering, to study the output graph
 ### Other Invariants
 They are invariants that are neither numeric nor boolean, but can be used to study the graphs returned in the filtering.
 
-
+| Spectral                           | Spectral                                  |
+|------------------------------------|-------------------------------------------|
+|     Adjacency Matrix               |     Signless Laplacian Spectrum           |
+|     Incidence Matrix               |     Normalized Laplacian Spectrum         |
+|     Laplacian Matrix               |     Distance Spectrum                     |
+|     Signless Laplacian Matrix      |     Adjacency Eigenvectors                |
+|     Normalized Laplacian Matrix    |     Laplacian Eigenvectors                |
+|     Distance Matrix                |     Signless Laplacian Eigenvectors       |
+|     Adjacency Spectrum             |     Distance Eigenvectors                 |
+|     Laplacian Spectrum             |     Normalized Laplacian Eigenvectors     |
 
 ## Technologies
 This section is to summarize the most important technologies we used in the project
