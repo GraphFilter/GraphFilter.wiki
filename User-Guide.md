@@ -39,7 +39,7 @@ You don't need to know how the format works. You can use websites to create it f
 * [House of graphs](https://hog.grinvin.org/MetaDirectory.action)
 * [Database from Brendan D. McKay](http://users.cecs.anu.edu.au/~bdm/data/graphs.html)  
 
-<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gif/choose_graph_files.gif" width="1000">
+<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gif/graph_files.gif" width="1000">
 
 -----------
 
@@ -77,3 +77,4 @@ You can also export all the graphs at once, by going to `File`>`Export all graph
 - graph6
 - pdf
 
+<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gif/project_window.gif" width="1000">
