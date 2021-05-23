@@ -84,4 +84,11 @@ They are invariants that are neither numeric nor boolean, but can be used to stu
 |     Laplacian Spectrum             |     Normalized Laplacian Eigenvectors     |
 
 ## Credits
+
+### Financial support
 This program is financed by the [Instituto Federal Sudeste de Minas Gerais - Juiz de Fora](https://www.ifsudestemg.edu.br/juizdefora).
+
+### Contributors
+- [Átila Arueira Jones](http://lattes.cnpq.br/0512886691975427) - supervisor
+- [Lavínia Beghini de Castro](http://lattes.cnpq.br/4628343748028263) - developer of the version 2.0
+- [Denilson Paula de Oliveira Ribeiro](http://lattes.cnpq.br/3015094474391866) - developer of the version 1.0
