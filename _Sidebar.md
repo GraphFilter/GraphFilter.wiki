@@ -1,4 +1,9 @@
-# Graph Filter Wiki
+<h1 align="center">
+  <a href="http://sistemas.jf.ifsudestemg.edu.br/graphfilter/home"><img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/icons/hexagon.png" alt="Graph Filter" width="100"></a>
+  <br><br>
+  Graph Filter Wiki
+  <br>
+</h1>
 
 * [Home](https://github.com/GraphFilter/GraphFilter/wiki)
    * [Development](https://github.com/GraphFilter/GraphFilter/wiki#development)
