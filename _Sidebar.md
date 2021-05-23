@@ -19,5 +19,5 @@
 * [Editing](https://github.com/GraphFilter/GraphFilter/wiki/Editing)
    * [Requirements](https://github.com/GraphFilter/GraphFilter/wiki/Editing#requirements)
    * [Setup](https://github.com/GraphFilter/GraphFilter/wiki/Editing#setup)
-   * [Adding Libraries](https://github.com/GraphFilter/GraphFilter/wiki/Editing#libraries)
    * [Running](https://github.com/GraphFilter/GraphFilter/wiki/Editing#running)
+   * [Adding Libraries](https://github.com/GraphFilter/GraphFilter/wiki/Editing#libraries)
