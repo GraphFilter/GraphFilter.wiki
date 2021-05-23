@@ -1,45 +1,140 @@
-## Operations and Invariants
+# Invariants
+Invariants are graph properties that depends only on the abstract structure, not on particular labeling or drawings of the graph. Examples include the number of vertices and the number of edges.
 Here we list all the graph operations and invariants already inserted in the project, with the respective library used for implementation.
 
 ### Numeric Invariants
 They can be used in the writing of (in)equations or after filtering, to study the output graphs.
 
-|     Structural                       |     Structural                     |     Spectral                   |
-|--------------------------------------|------------------------------------|--------------------------------|
-|     Chromatic number                 |     Average degree                 |     Largest   A-eigenvalue     |
-|     Number of   vertices             |     Vertex cover number            |     Largest   L-eigenvalue     |
-|     Number of edges                  |     Diameter                       |     Largest   Q-eigenvalue     |
-|     Clique number                    |     Radius                         |     Largest   D-eigenvalue     |
-|     Independence   number            |     Number of   components         |     Algebraic   connectivity   |
-|     Total domination   number        |     Vertex   connectivity          |                                |
-|     Domination number                |     Edge connectivity              |                                |
-|     Connected   domination number    |     Wiener index                   |                                |
-|     Matching number                  |     Estrada index                  |                                |
-|     Minimum degree                   |     Nullity                        |                                |
-|     Degree regularity                |     Number of   spanning trees     |                                |
-|     Maximum degree                   |     Density                        |                                |
-
-### Operations
-To build the in(equations) the user can calculate the numeric invariants not only in the graph, but can also use the **line graph** and **complement** operations.
-Reinforcing that you can still use several usual functions in mathematics: floor, ceiling, trigonometric functions, module, and others.
+<table>
+  <tr align="center">
+    <th colspan="3">Numeric Invariants</th>
+  </tr>
+  <tr>
+    <th colspan="2">Structural</th>
+    <th>Spectral</th>
+  </tr>
+  <tr>
+    <td>Chromatic number </td>
+    <td>Average degree</td>
+    <td>Largest A-eigenvalue</td>
+  </tr>
+  <tr>
+    <td>Number of vertices </td>
+    <td>Vertex cover number</td>
+    <td>Largest L-eigenvalue</td>
+  </tr>
+  <tr>
+    <td>Number of edges </td>
+    <td>Diameter</td>
+    <td>Largest Q-eigenvalue</td>
+  </tr>
+  <tr>
+    <td>Clique number </td>
+    <td>Radius</td>
+    <td>Largest D-eigenvalue</td>
+  </tr>
+  <tr>
+    <td>Independence number </td>
+    <td>Number of components</td>
+    <td>Algebraic connectivity</td>
+  </tr>
+  <tr>
+    <td>Total domination number </td>
+    <td>Vertex connectivity</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Domination number </td>
+    <td>Edge connectivity</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Connected domination number </td>
+    <td>Wiener index</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Matching number </td>
+    <td>Estrada index</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Minimum degree </td>
+    <td>Nullity</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Degree regularity </td>
+    <td>Number of spanning trees</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Maximum degree </td>
+    <td>Density</td>
+    <td></td>
+  </tr>
+</table>
 
 ### Boolean Invariants
 They can be used in the conditions or after filtering, to study the output graphs.
 
-|     Structural            |     Spectral                            |
-|---------------------------|-----------------------------------------|
-|     Planar                |     Some A-eigenvalue integer           |
-|     Connected             |     Some L-eigenvalue integer           |
-|     Biconnected           |     Some Q-eigenvalue integer           |
-|     Bipartite             |     Some D-eigenvalue integer           |
-|     Eulerian              |     A-integral                          |
-|     Chordal               |     L-integral                          |
-|     Triangle-free         |     Q-integral                          |
-|     Regular               |     D-integral                          |
-|     Claw-free             |     Largest A-eigenvalue is integer     |
-|     Tree                  |     Largest L-eigenvalue is integer     |
-|     Self-complementary    |     Largest Q-eigenvalue is integer     |
-|     Cubic                 |     Largest D-eigenvalue is integer     |
+<table>
+  <tr align="center">
+    <th colspan="2">Boolean Invariants</th>
+  </tr>
+  <tr>
+    <th>Structural</th>
+    <th>Spectral</th>
+  </tr>
+  <tr>
+    <td>Planar</td>
+    <td>Some L-eigenvalue integer</td>
+  </tr>
+  <tr>
+    <td>Connected</td>
+    <td>Some A-eigenvalue integer</td>
+  </tr>
+  <tr>
+    <td>Biconnected</td>
+    <td>Some Q-eigenvalue integer</td>
+  </tr>
+  <tr>
+    <td>Bipartite</td>
+    <td>Some D-eigenvalue integer</td>
+  </tr>
+  <tr>
+    <td>Eulerian</td>
+    <td>A-integral</td>
+  </tr>
+  <tr>
+    <td>Chordal</td>
+    <td>L-integral</td>
+  </tr>
+  <tr>
+    <td>Triangle-free</td>
+    <td>Q-integral</td>
+  </tr>
+  <tr>
+    <td>Regular</td>
+    <td>D-integral</td>
+  </tr>
+  <tr>
+    <td>Claw-free</td>
+    <td>Largest A-eigenvalue is integer</td>
+  </tr>
+  <tr>
+    <td>Tree</td>
+    <td>Largest L-eigenvalue is integer</td>
+  </tr>
+  <tr>
+    <td>Self-complementary</td>
+    <td>Largest Q-eigenvalue is integer</td>
+  </tr>
+  <tr>
+    <td>Cubic</td>
+    <td>Largest D-eigenvalue is integer</td>
+  </tr>
+</table>
 
 ### Other Invariants
 They are invariants that are neither numeric nor boolean, but can be used to study the graphs returned in the filtering.
@@ -54,3 +149,8 @@ They are invariants that are neither numeric nor boolean, but can be used to stu
 |     Distance Matrix                |     Signless Laplacian Eigenvectors       |
 |     Adjacency Spectrum             |     Distance Eigenvectors                 |
 |     Laplacian Spectrum             |     Normalized Laplacian Eigenvectors     |
+
+
+### Operations
+To build the in(equations) the user can calculate the numeric invariants not only in the graph, but can also use the **line graph** and **complement** operations.
+Reinforcing that you can still use several usual functions in mathematics: floor, ceiling, trigonometric functions, module, and others.
