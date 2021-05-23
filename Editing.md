@@ -45,6 +45,13 @@ pip install -r requirements.txt
 
 That will prevent you to install the libs in the local computer, and it will be available only on the project scope.  
 
+## Running
+
+To see the project running, inside the virtual environment at ```cmd```, run:
+```
+python main.py
+```
+
 ## Libraries
 
 To install a new library, inside the virtual environment, run the command:
@@ -57,11 +64,4 @@ Whenever you install a new library, you need to update the ```requirements.txt``
 At the ```cmd```, run:
 ```
 pip freeze > requirements.txt
-```
-
-## Running
-
-To see the project running, inside the virtual environment at ```cmd```, run:
-```
-python main.py
 ```
