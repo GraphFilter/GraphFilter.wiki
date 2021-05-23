@@ -1,1 +1,0 @@
-The program uses an equation system in order to filter the graphs. Here let's see how to write an equation and what operation does with examples.
