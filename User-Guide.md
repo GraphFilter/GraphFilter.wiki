@@ -9,7 +9,7 @@ Conditions utilizes [Boolean Invariants](https://github.com/GraphFilter/GraphFil
 - `Unchecked`, so that condition will be irrelevant in the filter.
 
 # Method
-The program disposes of two types of filtering: [Filter Graphs](#filter-graphs) and [Find Counterexample](#find-counterexample).
+The program disposes of two types of filtering: 
 
 - **Filter Graphs** will analyze each graph and discard from the result list those that do not satisfy the conditions
 - **Find Counterexample** will stop the search in the first graph that does not satisfy the conditions
