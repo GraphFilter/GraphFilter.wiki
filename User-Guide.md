@@ -75,6 +75,8 @@ They can be used in the writing of (in)equations or after filtering, to study th
   </tr>
 </table>
 
+To build the in(equations) the user can calculate the numeric invariants not only in the graph, but can also use the **line graph** and **complement** 
+
 ### Boolean Invariants
 They can be used in the conditions or after filtering, to study the output graphs.
 
@@ -151,6 +153,15 @@ They are invariants that are neither numeric nor boolean, but can be used to stu
 |     Laplacian Spectrum             |     Normalized Laplacian Eigenvectors     |
 
 
-### Operations
-To build the in(equations) the user can calculate the numeric invariants not only in the graph, but can also use the **line graph** and **complement** operations.
-Reinforcing that you can still use several usual functions in mathematics: floor, ceiling, trigonometric functions, module, and others.
+## Operations
+You can also use several usual functions in mathematics:
+
+| Trigonometric |  Basic     | Functions         | Utils      | Logic     | Constants |  Symbols              |
+| :-------      | :-------   |  :-------         |  :-------  |  :------- | :-------  | :-------              |
+| Sine          |  Sum       | Natural Logarithn | Floor      | AND       | PI        | Equal                 |
+| Cosine        | Subtraction| Logarithn         | Ceiling    | OR        |           | Different             |
+| Tangent       | Division   | Square Root       | Modulus    |           |           | Less Than             |
+|               | Product    | Modulus           |            |           |           | Greater Than          |
+|               | Power      |                   |            |           |           | Less or Equal Than    |
+|               |            |                   |            |           |           | Greater or Equal Than |
+
