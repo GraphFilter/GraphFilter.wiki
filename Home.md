@@ -1,12 +1,17 @@
-# Welcome to the Graph Filter Wiki!
+<h1 align="center">
+  <a href="http://sistemas.jf.ifsudestemg.edu.br/graphfilter/home"><img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/icons/hexagon.png" alt="Graph Filter" width="200"></a>
+  <br><br>
+  Welcome to Graph Filter Wiki!
+  <br>
+</h1>
 Graph Filter is a program with tools that help the study of Graph Theory and Graph's Spectral Theory.
 
-The main objective is to filter graphs by conditions the user gives, with a visualization of the filtered graphs and does not require any code.
+The main objective is to filter graphs by conditions the user gives, with a visualization of the filtered graphs and does not require any programming language knowledge.
 
 This program is the result of the Scientific Initiation project of Lavínia Beghini, supervised by professor Átila A. Jones, financed by the [Instituto Federal Sudeste de Minas Gerais - Juiz de Fora](https://www.ifsudestemg.edu.br/juizdefora).
 
 ## Development
-This project is an upgrade of another project that was primarily made in C#, also named [GraphFilter](https://github.com/GraphFilter/GraphFilter-Deprecated)
+This project is an upgrade of another project that was primarily made in C#, [GraphFilter v1.0](https://github.com/GraphFilter/GraphFilter-Deprecated)
 
 ### Motivation
 At a first glance, the C# project implemented what it was expected, and the continuation of the project only aimed to upgrade what was already done. At a first sight what the project needed was to implement a better way to filter the results in a faster way, and implement some more calculations upon the graphs.
@@ -33,7 +38,7 @@ Here we list all the graph operations and invariants already inserted in the pro
 ### Numeric Invariants
 They can be used in the writing of (in)equations or after filtering, to study the output graphs.
 
-|     Structural                       |     Structural                     |     Spectral                  |
+|     Structural                       |     Structural                     |     Spectral                   |
 |--------------------------------------|------------------------------------|--------------------------------|
 |     Chromatic number                 |     Average degree                 |     Largest   A-eigenvalue     |
 |     Number of   vertices             |     Vertex cover number            |     Largest   L-eigenvalue     |
