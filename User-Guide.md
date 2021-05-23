@@ -52,7 +52,7 @@ On the tool bar in the top of the window, there is a combo-box with a list of th
 ## Docks
 This window is divided in four docks:
 - Visualize: where you can see an interactive plot of the selected graph
-- Invariants: where you can choose an invariants to be calculated upon the current selected graph
+- Invariants: where you can choose [invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#invariants) to be calculated upon the current selected graph
 - Info: displays the results of the checked invariants at Invariants dock
 - Dictionary: displays a brief definition for the invariants
 
