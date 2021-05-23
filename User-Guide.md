@@ -141,17 +141,47 @@ They can be used in the conditions or after filtering, to study the output graph
 ### Other Invariants
 They are invariants that are neither numeric nor boolean, but can be used to study the graphs returned in the filtering.
 
-| Spectral                           | Spectral                                  |
-|------------------------------------|-------------------------------------------|
-|     Adjacency Matrix               |     Signless Laplacian Spectrum           |
-|     Incidence Matrix               |     Normalized Laplacian Spectrum         |
-|     Laplacian Matrix               |     Distance Spectrum                     |
-|     Signless Laplacian Matrix      |     Adjacency Eigenvectors                |
-|     Normalized Laplacian Matrix    |     Laplacian Eigenvectors                |
-|     Distance Matrix                |     Signless Laplacian Eigenvectors       |
-|     Adjacency Spectrum             |     Distance Eigenvectors                 |
-|     Laplacian Spectrum             |     Normalized Laplacian Eigenvectors     |
-
+<table>
+  <tr align="center">
+    <th colspan="2">Spectral</th>
+  </tr>
+  <tr>
+    <td>Adjacency Matrix</td>
+    <td>Signless Laplacian Spectrum</td>
+  </tr>
+  <tr>
+    <td>Incidence Matrix</td>
+    <td>Normalized Laplacian Spectrum</td>
+  </tr>
+  <tr>
+    <td>Laplacian Matrix</td>
+    <td>Distance Spectrum</td>
+  </tr>
+  <tr>
+    <td>Signless Laplacian Matrix</td>
+    <td>Adjacency Eigenvectors</td>
+  </tr>
+  <tr>
+    <td>Normalized Laplacian Matrix</td>
+    <td>Laplacian Eigenvectors</td>
+  </tr>
+  <tr>
+    <td>Distance Matrix</td>
+    <td>Signless Laplacian Eigenvectors</td>
+  </tr>
+  <tr>
+    <td>Adjacency Spectrum</td>
+    <td>Q-integral</td>
+  </tr>
+  <tr>
+    <td>Regular</td>
+    <td>Distance Eigenvectors</td>
+  </tr>
+  <tr>
+    <td>Laplacian Spectrum</td>
+    <td>Normalized Laplacian Eigenvectors</td>
+  </tr>
+</table>
 
 ## Operations
 You can also use several usual functions in mathematics:
