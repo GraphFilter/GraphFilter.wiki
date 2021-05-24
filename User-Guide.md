@@ -12,7 +12,7 @@ First, it will be asked the Project Name and the Project location where you want
 
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images_readme/first-wizard-page.png" width="1000">
 
-## Equations and inequations
+## Equations
 You can enter equations or inequations using invariants, graph operations and math operations. The functionalities can be inserted by the buttons or by typing their name.
 - `Validation`: You can only proceed to the next page if you enter a valid (in)equation or keep the text box blank.
 - `Miscellaneous in(equations)`: You can combine different in(equations) using the logical AND or OR.
