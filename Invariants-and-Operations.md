@@ -188,8 +188,8 @@ You can also use several usual functions in mathematics:
 
 | Trigonometric |  Basic     | Functions         | Utils      | Logic     | Constants |  Symbols              |
 | :-------      | :-------   |  :-------         |  :-------  |  :------- | :-------  | :-------              |
-| Sine          |  Sum       | Natural Logarithn | Floor      | AND       | PI        | Equal                 |
-| Cosine        | Subtraction| Logarithn         | Ceiling    | OR        |           | Different             |
+| Sine          |  Sum       | Natural Logarithm | Floor      | AND       | PI        | Equal                 |
+| Cosine        | Subtraction| Logarithm         | Ceiling    | OR        |           | Different             |
 | Tangent       | Division   | Square Root       | Modulus    |           |           | Less Than             |
 |               | Product    | Modulus           |            |           |           | Greater Than          |
 |               | Power      |                   |            |           |           | Less or Equal Than    |
