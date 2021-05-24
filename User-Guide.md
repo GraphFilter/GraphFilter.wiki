@@ -29,7 +29,7 @@ The program disposes of two types of filtering:
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gif/choose_method.gif" width="1000">
 
 ## Graph Files
-The program filter graphs in the Graph6 format, that stores undirected graphs in a compact manner, using only printable ASCII characters. Files in this format have text type and contain one line per graph. 
+The program filter graphs in the [Graph6](https://users.cecs.anu.edu.au/~bdm/data/formats.txt) format, that stores undirected graphs in a compact manner, using only printable ASCII characters. Files in this format have text type and contain one line per graph. 
 
 The program reads these graphs from a `.txt` or `.g6` file formats.
 You can choose as many files as you want.
