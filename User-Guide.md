@@ -12,6 +12,9 @@ First, it will be asked the Project Name and the Project location where you want
 
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images_readme/first-wizard-page.png" width="1000">
 
+## Equations
+
+<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gif/equation_page_border.gif" width="1000">
 
 ## Conditions
 
