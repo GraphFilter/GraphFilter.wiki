@@ -14,9 +14,9 @@ First, it will be asked the Project Name and the Project location where you want
 
 ## Equations and inequations
 You can enter equations or inequations using invariants, graph operations and math operations. The functionalities can be inserted by the buttons or by typing their name.
-- 'Validation': You can only proceed to the next page if you enter a valid (in)equation or keep the text box blank.
-- 'Miscellaneous in(equations)': You can combine different in(equations) using the logical AND or OR.
-- 'Composition': Functions applied to graphs can be composed. 
+- `Validation`: You can only proceed to the next page if you enter a valid (in)equation or keep the text box blank.
+- `Miscellaneous in(equations)`: You can combine different in(equations) using the logical AND or OR.
+- `Composition`: Functions applied to graphs can be composed. 
 
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gif/equation_page_border.gif" width="1000">
 
