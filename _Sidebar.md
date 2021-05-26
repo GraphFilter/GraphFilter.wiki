@@ -27,3 +27,4 @@
    * [Setup](https://github.com/GraphFilter/GraphFilter/wiki/Editing#setup)
    * [Running](https://github.com/GraphFilter/GraphFilter/wiki/Editing#running)
    * [Adding Libraries](https://github.com/GraphFilter/GraphFilter/wiki/Editing#libraries)
+* [Build](https://github.com/GraphFilter/GraphFilter/wiki/Build)
