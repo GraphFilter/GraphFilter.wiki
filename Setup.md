@@ -151,4 +151,6 @@ After configuring the spec file, run the following command:
 ```
 pyinstaller app.spec
 ```
-And then you will see that two folders were created inside the project structure: `build` and `dist`.
+And then you will see that two folders were created inside the project structure: `build` and `dist`.  
+Inside `dist` will be an executable file that runs the program.
+
