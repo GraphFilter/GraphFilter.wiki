@@ -1,0 +1,133 @@
+## Requirements
+
+To run and edit the project, be sure to have installed in your computer the following softwares:
+
+- [Python](https://www.python.org/downloads/)
+- A code editor
+
+After that, you'll need to clone this repo:
+
+```
+git clone https://github.com/GraphFilter/GraphFilter.git
+```
+### Virtual Environment
+
+A virtual environment is a place where you can add and modify libraries installations separated from your local Python. Using a virtual environment helps to maintain the applications isolated, since each application utilizes its own version of a library and has different packages as well.
+
+Inside the project directory, [create a virtual environment](https://docs.python.org/3/library/venv.html) (venv)
+
+At the ```cmd```, type:
+
+```
+python -m venv ./venv
+```
+
+After that you should see a venv directory.
+
+To run commands using venv, navigate to ```Scripts``` directory inside ```venv```:
+```
+GraphFilter
+│   ...
+│   app.py
+│   ...
+└─── venv
+     └─── Scripts
+         │   activate
+```
+To use the virtual environment, run:
+
+```
+./activate
+```
+The terminal will show you that you are inside the virtual environment somehow, with a flag (venv) above the insert line.  
+Then, using the virtual environment, install the project requirements:
+
+```
+pip install -r requirements.txt
+```
+
+That will prevent you to install the libs in the local computer, and it will be available only on the project scope.  
+
+## Libraries
+
+To install a new library, inside the virtual environment, run the command:
+```
+pip install your-library
+```
+Whenever you install a new library, you need to update the ```requirements.txt``` file.
+
+At the ```cmd```, run:
+```
+pip freeze > requirements.txt
+```
+
+## Running
+
+To see the project running, inside the virtual environment at ```cmd```, run:
+```
+python app.py
+```
+
+## Building
+To build the project, PyInstaller will be used. You can use it directly from the virtual environment.
+
+### Simpleeval modification
+
+Simpleeval has a problem when building that throws an error because there is a method missing in the source code. To solve this, navigate to:
+
+```
+venv/Lib/site-packages/simpleeval.py
+```
+And anywhere in the file, add the following method:
+ 
+```python
+def help():
+  pass
+```
+This solves the problem, but it's not a good practice. 
+
+
+### Create a spec file
+The spec file tells PyInstaller how to build the project, setting up some configurations.  
+There is a command that creates a file with a template based on the options we give:  
+- ``` -i [path]  ``` : add a icon to the executable file that its in the given path
+- ``` -w  ``` : create a windowned application without showing the console
+
+To create the spec file, run the following command:
+```
+pyi-makespec -i resources/icons/hexagon.ico -w app.py
+```
+This will create an ```app.spec``` file.
+
+### Add files to spec
+The program needs some files in a determinate path that cannot be bundled, and we need to add them in the spec file.  
+
+Inside the ```app.spec``` file, add the following configuration:
+
+```spec
+added_files = [
+         ( 'resources/data', './resources/data' ),
+         ( 'resources/icons', './resources/icons' )
+         ]
+a = Analysis(['app.py'],
+             ...
+             datas=added_files,
+
+```
+
+### Change executable name
+
+In the same ```app.spec``` file, change the name of the outputted executable file:
+
+```spec
+exe = EXE(pyz,
+          ...
+          name='GraphFilter',
+```
+### Run PyInstaller
+After configuring the spec file, run the following command:
+
+```
+pyinstaller app.spec
+```
+And then you will see that two folders were created inside the project structure: `build` and `dist`.
