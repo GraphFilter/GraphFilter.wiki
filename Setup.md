@@ -24,7 +24,8 @@ python -m venv ./venv
 
 After that you should see a venv directory.
 
-To run commands using venv, navigate to ```Scripts``` directory inside ```venv```:
+To run commands using venv, navigate to find the `activate` file:
+#### Windows:
 ```
 GraphFilter
 │   ...
@@ -34,12 +35,22 @@ GraphFilter
      └─── Scripts
          │   activate
 ```
-To use the virtual environment, run:
 
+#### Linux:
+```
+GraphFilter
+│   ...
+│   app.py
+│   ...
+└─── venv
+     └─── bin
+         │   activate
+```
+To use the virtual environment, run:
 ```
 ./activate
 ```
-The terminal will show you that you are inside the virtual environment somehow, with a flag (venv) above the insert line.  
+The terminal will show you that you are inside the virtual environment somehow, usually with a flag (venv) above the insert line.  
 Then, using the virtual environment, install the project requirements:
 
 ```
@@ -69,20 +80,28 @@ python app.py
 ```
 
 ## Building
-To build the project, PyInstaller will be used. You can use it directly from the virtual environment.
+To build the project, PyInstaller will be required. You can use it directly from the virtual environment.
 
 ### Simpleeval modification
 
-Simpleeval has a problem when building that throws an error because there is a method missing in the source code. To solve this, navigate to:
+Simpleeval has a problem when building that throws an error because there is a method missing in the source code. To solve this, navigate to the `simpleeval.py` file:
 
+#### Windows
 ```
 venv/Lib/site-packages/simpleeval.py
 ```
-And anywhere in the file, add the following method:
+
+#### Linux
+```
+venv/lib/python3.8/site-packages/simpleeval.py
+```
+And above the line that declares `DISALLOW_FUNCTIONS`, add the empty `help` method:
  
 ```python
 def help():
   pass
+
+DISALLOW_FUNCTIONS = { .... }
 ```
 This solves the problem, but it's not a good practice. 
 
@@ -102,7 +121,7 @@ This will create an ```app.spec``` file.
 ### Add files to spec
 The program needs some files in a determinate path that cannot be bundled, and we need to add them in the spec file.  
 
-Inside the ```app.spec``` file, add the following configuration:
+Inside the ```app.spec``` file, declare a variable to map the files required, and set `datas` inside `a` to reference this variable:
 
 ```spec
 added_files = [
