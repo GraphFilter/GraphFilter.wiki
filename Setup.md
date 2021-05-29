@@ -95,6 +95,8 @@ venv/Lib/site-packages/simpleeval.py
 ```
 venv/lib/python3.8/site-packages/simpleeval.py
 ```
+> The python version may be different than 3.8
+
 And above the line that declares `DISALLOW_FUNCTIONS`, add the empty `help` method:
  
 ```python
