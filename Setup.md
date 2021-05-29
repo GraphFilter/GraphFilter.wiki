@@ -105,7 +105,7 @@ def help():
 
 DISALLOW_FUNCTIONS = { .... }
 ```
-This solves the problem, but it's not a good practice. 
+> This solves the problem, but it's not a good practice. An [issue was opened](https://github.com/danthedeckie/simpleeval/issues/88) in the GitHub's simpleeval to inform them about the problem.
 
 
 ### Create a spec file
