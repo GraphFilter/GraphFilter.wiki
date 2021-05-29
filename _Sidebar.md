@@ -24,7 +24,7 @@
    * [Operations](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#operations)
 * [Setup](https://github.com/GraphFilter/GraphFilter/wiki/Setup)
    * [Requirements](https://github.com/GraphFilter/GraphFilter/wiki/Setup#requirements)
-   * [Virtual Environment](https://github.com/GraphFilter/GraphFilter/wiki/Setup#virtual-environmen)
+   * [Virtual Environment](https://github.com/GraphFilter/GraphFilter/wiki/Setup#virtual-environment)
    * [Adding Libraries](https://github.com/GraphFilter/GraphFilter/wiki/Setup#adding-libraries)
    * [Running](https://github.com/GraphFilter/GraphFilter/wiki/Setup#running)
    * [Building](https://github.com/GraphFilter/GraphFilter/wiki/Setup#building)
