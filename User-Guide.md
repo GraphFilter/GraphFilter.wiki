@@ -29,7 +29,7 @@ This page also has the following features:
 - `Composition`: The in(equations) may involve composition of invariants and operations using parentheses, the usual composition notation.
 
 Examples of (in)equations:
-XXXXhtml
+&#967
 
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gif/equation_page_border.gif" width="1000">
 
