@@ -42,7 +42,8 @@ Conditions utilizes [Boolean Invariants](https://github.com/GraphFilter/GraphFil
 - `False`, if you want the condition to not be satisfied;
 - `Unchecked`, so that condition will be irrelevant in the filter.
 
-These are also divided into structural and spectral invariantes, as in numerical invariants, 
+These are also divided into structural and spectral invariantes, as in numeric invariants.
+
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gif/check_conditions.gif" width="1000">
 
 ## Method
