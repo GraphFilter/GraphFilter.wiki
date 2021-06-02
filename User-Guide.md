@@ -24,9 +24,14 @@ The buttons are organized into tabs, divided into the following sections:
 - `Graph Operations`: These are basic operations that are applied to a single graph and return another graph. So the invariants of the previous tabs can be applied to the graphs of the input files or in some operation of the graph. The operations are *complementary graph*, *line graph*, *clique graph* or the *graph itself*.
 - `Math Operations`: They are common operations in mathematics, these are trigonometric functions, module, modular, power, logical connective, floor, ceiling, among others.
 
+This page also has the following features:
+
 - `Validation`: You can only proceed to the next page if you enter a valid (in)equation or keep the text box blank.
 - `Miscellaneous in(equations)`: You can combine different in(equations) using the logical AND or OR.
 - `Composition`: The in(equations) may involve composition of invariants and operations using parentheses, the usual composition notation.
+
+Examples of (in)equations:
+XXXXhtml
 
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gif/equation_page_border.gif" width="1000">
 
