@@ -29,9 +29,9 @@ This page also has the following features:
 - `Composition`: The in(equations) may involve composition of invariants and operations using parentheses, the usual composition notation.
 
 Examples of (in)equations:
-- χ(ℓ(G))/2≤floor(μ₁(G))+1-π^2
-- EE(G)+diam(comp(ℓ(G))>ln(λ₂(G))+1
-- Δ(G)>5 AND r(Ƙ(G))==diam(G) AND Е(G)>10
+- χ(ℓ(G))/2 ≤ floor(μ₁(G))+1-π^2
+- EE(G)+diam(comp(ℓ(G)) > ln(λ₂(G))+1
+- Δ(G) > 5 AND r(Ƙ(G)) == diam(G) AND Е(G) > 10
 
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gif/equation_page_border.gif" width="1000">
 
