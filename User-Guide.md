@@ -17,8 +17,8 @@ You can enter equations and inequalities by typing, using the names of the invar
 
 The buttons are organized into tabs, divided into the following sections:
 
-- `Numeric Structural Invariantes`: They are the invariants that are directly related to the structural properties of the graph.
-- `Numeric Spectral Invariantes`: They are the invariants that are directly related to the spectral properties of the graph. That is, they are related to matrices and eigenvalues in graphs.
+- `Numeric Structural Invariants`: They are the invariants that are directly related to the structural properties of the graph.
+- `Numeric Spectral Invariants`: They are the invariants that are directly related to the spectral properties of the graph. That is, they are related to matrices and eigenvalues in graphs.
 - `Graph Operations`: These are basic operations that are applied to a single graph and return another graph. So the invariants of the previous tabs can be applied to the graphs of the input files or in some operation of the graph. The operations available are *complementary graph*, *line graph*, *clique graph* or the *graph itself*.
 - `Math Operations`: They are common operations in mathematics, these are trigonometric functions, module, modular, power, logical connective, floor, ceiling, and others.
 
