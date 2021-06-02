@@ -13,16 +13,14 @@ First, it will be asked the Project Name and the Project location where you want
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images_readme/first-wizard-page.png" width="1000">
 
 ## Equations
-You can enter equations and inequalities by typing, using the names of the invariants, or using the buttons. For a better visualization of the in(equation) the buttons and invariant names entered are converted into symbols in the text box.
-
-Some invariants and operations on graphs already have a usual symbology, those that do not have a fixed notation also use some symbology, by initials or abbreviation.
+You can enter equations and inequalities by typing, using the names of the invariants, or the buttons. For a better visualization the buttons and invariant names entered are converted into symbols in the text box. Some invariants and operations on graphs already have a usual symbology, those that do not have a fixed notation, also use some symbology by initials or abbreviation.
 
 The buttons are organized into tabs, divided into the following sections:
 
 - `Numeric Structural Invariantes`: They are the invariants that are directly related to the structural properties of the graph.
 - `Numeric Spectral Invariantes`: They are the invariants that are directly related to the spectral properties of the graph. That is, they are related to matrices and eigenvalues in graphs.
-- `Graph Operations`: These are basic operations that are applied to a single graph and return another graph. So the invariants of the previous tabs can be applied to the graphs of the input files or in some operation of the graph. The operations are *complementary graph*, *line graph*, *clique graph* or the *graph itself*.
-- `Math Operations`: They are common operations in mathematics, these are trigonometric functions, module, modular, power, logical connective, floor, ceiling, among others.
+- `Graph Operations`: These are basic operations that are applied to a single graph and return another graph. So the invariants of the previous tabs can be applied to the graphs of the input files or in some operation of the graph. The operations available are *complementary graph*, *line graph*, *clique graph* or the *graph itself*.
+- `Math Operations`: They are common operations in mathematics, these are trigonometric functions, module, modular, power, logical connective, floor, ceiling, and others.
 
 This page also has the following features:
 
