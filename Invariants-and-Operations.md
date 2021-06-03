@@ -184,6 +184,7 @@ They are invariants that are neither numeric nor boolean, but can be used to stu
 </table>
 
 ## Operations
+### Math Operations
 You can also use several usual functions in mathematics:
 
 | Trigonometric |  Basic     | Functions         | Utils      | Logic     | Constants |  Symbols              |
@@ -195,3 +196,5 @@ You can also use several usual functions in mathematics:
 |               | Power      |                   |            |           |           | Less or Equal Than    |
 |               |            |                   |            |           |           | Greater or Equal Than |
 
+### Graph Operations
+The operations available are *complementary graph*, *line graph*, *clique graph* or the *graph itself*.
