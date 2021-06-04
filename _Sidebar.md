@@ -22,6 +22,8 @@
       * [Boolean Invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#boolean-invariants)
       * [Other Invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#other-invariants)
    * [Operations](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#operations)
+      * [Math Operations](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#math-operations)
+      * [Graph Operations](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#graph-operations)
 * [Configurations](https://github.com/GraphFilter/GraphFilter/wiki/Configurations)
    * [Setup](https://github.com/GraphFilter/GraphFilter/wiki/Configurations#setup)
    * [Cloning](https://github.com/GraphFilter/GraphFilter/wiki/Configurations#cloning)
