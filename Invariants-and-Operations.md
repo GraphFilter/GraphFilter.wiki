@@ -197,4 +197,9 @@ You can also use several usual functions in mathematics:
 |               |            |                   |            |           |           | Greater or Equal Than |
 
 ### Graph Operations
-The operations available are *complementary graph*, *line graph*, *clique graph* or the *graph itself*.
+These are basic operations that are applied to a single graph and return another graph.
+|Graph Operations      |
+|:--------             |
+| Complementary Graph  |
+| Line Graph           |
+| Graph                |
