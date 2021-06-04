@@ -9,7 +9,7 @@ To run and edit the project, be sure to have installed in your computer the foll
 
 ## Cloning
 
-To clone this repo using git, go to a folder where you want the project to be, and run:
+To clone this repo using git, using the terminal, go to a folder where you want the project to be and run:
 
 ```
 git clone https://github.com/GraphFilter/GraphFilter.git
