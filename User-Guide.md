@@ -116,4 +116,4 @@ You can also export all the graphs at once, by going to `File`>`Export all graph
 - graph6
 - pdf
 
-<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gif/project_window.gif" width="1000">
+<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/project_window.gif" width="1000">
