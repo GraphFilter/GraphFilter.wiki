@@ -24,7 +24,7 @@ The buttons are organized into tabs, divided into the following sections:
 
 - [**Numeric Structural Invariants**](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#numeric-invariants), directly related to the structural properties of the graph.
 - [**Numeric Spectral Invariants**](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#numeric-invariants), directly related to the spectral properties of the graph. That is, they are related to matrices and eigenvalues in graphs.
-- [**Graph Operations**](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#graph-operations) are basic operations that are applied to a single graph and return another graph. The invariants of the previous tabs can be applied to the graphs of the input files or in some operation of the graph. 
+- [**Graph Operations**](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#graph-operations) are used by the invariants of the previous tabs, and can be applied to the graphs of the input files or in some operation of the graph. 
 - [**Math Operations**](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#math-operations) are common operations in mathematics
 
 This page also has the following features:
