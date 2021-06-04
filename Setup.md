@@ -4,12 +4,20 @@ To run and edit the project, be sure to have installed in your computer the foll
 
 - [Python](https://www.python.org/downloads/)
 - A code editor
+- [Git](https://git-scm.com/downloads) (optional)
 
-After that, you'll need to clone this repo:
+## Cloning
+
+To clone this repo using git, go to a folder where you want the project to be, and run:
 
 ```
 git clone https://github.com/GraphFilter/GraphFilter.git
 ```
+
+## Downloading
+
+You can download the source code from a [release](https://github.com/GraphFilter/GraphFilter/releases).
+
 ### Virtual Environment
 
 A virtual environment is a place where you can add and modify libraries installations separated from your local Python. Using a virtual environment helps to maintain the applications isolated, since each application utilizes its own version of a library and has different packages as well.
