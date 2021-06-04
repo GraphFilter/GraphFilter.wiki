@@ -11,7 +11,7 @@ Opening the program, you will see the Main Window, with two button options: `Ope
 ## Project basic information
 First, it will be asked the Project Name and the Project location where you want to save the project. 
 
-<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/wizard_project_info.png" width="1000">
+<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/wizard_project_info.png" width="900">
 
 ## Equations
 You can enter equations and inequalities in two ways:
@@ -37,6 +37,7 @@ This page also has the following features:
 ```
 χ(ℓ(G))/2 ≤ floor(μ₁(G))+1-π^2
 ```
+> Half of the chromatic number of the line graph is less than or equal to the floor of the greatest Laplacian eigenvalue plus the constant 1 minus π squared 
 
 ```
 EE(G)+diam(comp(ℓ(G)) > ln(λ₂(G))+1
