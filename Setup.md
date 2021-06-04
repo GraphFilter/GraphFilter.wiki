@@ -18,7 +18,7 @@ git clone https://github.com/GraphFilter/GraphFilter.git
 
 You can download the source code from a [release](https://github.com/GraphFilter/GraphFilter/releases).
 
-### Virtual Environment
+## Virtual Environment
 
 A virtual environment is a place where you can add and modify libraries installations separated from your local Python. Using a virtual environment helps to maintain the applications isolated, since each application utilizes its own version of a library and has different packages as well.
 
