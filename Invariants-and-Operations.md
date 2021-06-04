@@ -78,7 +78,7 @@ They can be used in the writing of (in)equations or after filtering, to study th
     <td>       </td>
   </tr>
   <tr>
-     <td colspan="3">Wherte M can be the matrices: <br>Adjacency, Laplacian, Signless Laplacian, Normalized Laplacian or Distance.</td>
+     <td colspan="3">Where the matrix M can be: <br>Adjacency, Laplacian, Signless Laplacian, Normalized Laplacian or Distance.</td>
   </tr>
 </tbody>
 </table>
@@ -132,7 +132,7 @@ They can be used in the conditions or after filtering, to study the output graph
     <td>       </td>
   </tr>
   <tr>
-    <td colspan="3">Wherte M can be the matrices: <br>Adjacency, Laplacian, Signless Laplacian, Normalized Laplacian or Distance.</td>
+    <td colspan="3">Where the matrix M can be: <br>Adjacency, Laplacian, Signless Laplacian, Normalized Laplacian or Distance.</td>
   </tr>
 </tbody>
 </table>
@@ -169,7 +169,7 @@ They are invariants that are neither numeric nor boolean, but can be used to stu
     <td>Minimum edge cover (set)</td>
   </tr>
   <tr>
-    <td colspan="3">Wherte M can be the matrices: <br>Adjacency, Laplacian, Signless Laplacian, Normalized Laplacian or Distance.</td>
+    <td colspan="3">Where the matrix M can be: <br>Adjacency, Laplacian, Signless Laplacian, Normalized Laplacian or Distance.</td>
   </tr>
 </tbody>
 </table>
