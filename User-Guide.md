@@ -29,21 +29,29 @@ The buttons are organized into tabs, divided into the following sections:
 
 This page also has the following features:
 
-- `Validation`: You can only proceed to the next page if you enter a valid (in)equation or keep the text box blank.
-- `Miscellaneous in(equations)`: You can combine different in(equations) using the logical AND or OR.
-- `Composition`: The in(equations) may involve composition of invariants and operations using parentheses, the usual composition notation.
+- **Validation**: You can only proceed to the next page if you enter a valid (in)equation or keep the text box blank.
+- **Combined in(equations)**: in(equations) can be combined using the logical AND or OR.
+- **Composition**: The in(equations) may involve composition of invariants and operations using parentheses, the usual composition notation.
 
-Examples of (in)equations:
-- χ(ℓ(G))/2 ≤ floor(μ₁(G))+1-π^2
-- EE(G)+diam(comp(ℓ(G)) > ln(λ₂(G))+1
-- Δ(G) > 5 AND r(Ƙ(G)) == diam(G) AND Е(G) > 10
+### Examples:
+```
+χ(ℓ(G))/2 ≤ floor(μ₁(G))+1-π^2
+```
+
+```
+EE(G)+diam(comp(ℓ(G)) > ln(λ₂(G))+1
+```
+
+```
+Δ(G) > 5 AND r(Ƙ(G)) == diam(G) AND Е(G) > 10
+```
 
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gif/equation_page_border.gif" width="1000">
 
 ## Conditions
 
 Conditions utilizes [Boolean Invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#boolean-invariants) to filter the graphs. You can mark a condition as:
-- `True` if you want that condition to be satisfied
+- `True`, if you want that condition to be satisfied
 - `False`, if you want the condition to not be satisfied;
 - `Unchecked`, so that condition will be irrelevant in the filter.
 
