@@ -80,27 +80,61 @@ You don't need to know how the format works. You can use websites to create it f
 
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/wizard_input_graphs.png" width="1000">
 
+## Review
+
+The last step of the wizard is a review page where you can confirm the configurations you have settled up so far.
+
+<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/wizard_review.png" width="1000">
+
+Clicking in the Start button, a Loading Screen appears, showing you the progress of the filtering. When the load finishes, you can see the [Project Window](#project-window).
+
 -----------
 
-After that, you will see a Review Page so you can confirm all the steps you have done so far. Clicking in the Start button, a Loading Screen appears, showing you the progress of the filtering. When the load finishes, you can see the [Project Window](#project-window).
-
 # Project Window
-At the Project Window, you can see the result of your filtering.  
+At the Project Window, you can see the result of your filtering. 
+
+## Tool bar 
 On the tool bar in the top of the window, there is a combo-box with a list of the resulting graphs and their respective graph6 code. There is also two arrows to help you change from a graph to another.
 
+<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/project_window_tool_bar.png" width="1000">
+
 ## Docks
-This window is divided in four docks:
-- Visualize: where you can see an interactive plot of the selected graph
-- Invariants: where you can choose [invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#invariants) to be calculated upon the current selected graph
-- Info: displays the results of the checked invariants at Invariants dock
-- Dictionary: displays a brief definition for the invariants
+The project window is divided in four docks:
+- [Visualize](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#visualize)
+- [Invariants](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#invariants)
+- [Info](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#info)
+- [Dictionary](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#dictionary)
 
-The docks are floatable, which means that they can be replaced in another part or the window, or even removed from the project, appearing in a separate window. They can also be closed.
+The docks are floatable, which means that they can be replaced in another part or the window, or even removed from the project, appearing in a separate window. To do that, drag and drop the desired dock to the new place you want it to be.
 
-To enable them again, go to `View` and choose the dock you want to see.
+Docks can also be closed by clicking in the `x` button at the top bar.
 
-If you want to restore the default layout, go to `Window`>`Restore Default Layout`
+After closing it, if you want to enable them again, go to `View` and choose the dock you want to see.
 
+After moving the docks around. if you want to restore the default layout, go to `Window`>`Restore Default Layout`
+
+### Visualize
+In here you see see an interactive plot of the selected graph.  
+You can drag and drop vertices around the canvas, pressing and hold the left mouse button.  
+With the mouse scroll wheel, you can zoom in or out the image of the graph.  
+  
+Clicking with the right mouse button, you will see a few options:
+- View all: will zoom in and centralize the current graph 
+- X Axis: you can manually move the graph in the X axis
+- Y Axis: you can manually move the graph in the Y axis
+- Mouse Mode:
+   - 3 button (default): you can interact with the graph using 3 mouse buttons (left button, right button and scroll wheel)
+   - 1 button: you interact with the button only with the left mouse button
+- Export: opens a window with export options of the current graph
+
+### Invariants
+where you can choose [invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#invariants) to be calculated upon the current selected graph
+
+### Info
+displays the results of the checked invariants at Invariants dock
+
+### Dictionary
+displays a brief definition for the invariants
 ## Export
 ### Current graph
 You can export the current graph by click with the right mouse button in the Visualize dock, go to `Export...` option and choose the format you want, that can be:
