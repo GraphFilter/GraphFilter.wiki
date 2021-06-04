@@ -1,4 +1,4 @@
-## Before Start
+## Setup
 
 To run and edit the project, be sure to have installed in your computer the following software:
 
