@@ -1,8 +1,9 @@
-## Requirements
+## Before Start
 
-To run and edit the project, be sure to have installed in your computer the following softwares:
+To run and edit the project, be sure to have installed in your computer the following software:
 
 - [Python](https://www.python.org/downloads/)
+- [Pip](https://pip.pypa.io/en/stable/installing/)
 - A code editor
 - [Git](https://git-scm.com/downloads) (optional)
 
@@ -59,13 +60,16 @@ To use the virtual environment, run:
 ./activate
 ```
 The terminal will show you that you are inside the virtual environment somehow, usually with a flag (venv) above the insert line.  
-Then, using the virtual environment, install the project requirements:
+
+## Install required libraries
+
+Preferably using the virtual environment, install the project requirements:
 
 ```
 pip install -r requirements.txt
 ```
 
-That will prevent you to install the libs in the local computer, and it will be available only on the project scope.  
+You can also install the libraries using your local python. However, the virtual environment will prevent you to install the libs in the local computer, and it will be available only on the project scope, avoiding conflicting versions of the libs. But you have to remember to always activate the virtual environment before running or editing.
 
 ## Adding Libraries
 
