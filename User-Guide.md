@@ -92,6 +92,7 @@ The last step of the wizard is a review page where you can confirm the configura
 <h4 align="center">
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/wizard_review.png" width="800">
 </h4>
+
 Clicking in the Start button, a Loading Screen appears, showing you the progress of the filtering. When the load finishes, you can see the [Project Window](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#project-window).
 
 -----------
