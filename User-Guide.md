@@ -13,6 +13,7 @@ First, it will be asked the Project Name and the Project location where you want
 <h4 align="center">
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/wizard_project_info.png" width="800">
 </h4>
+
 ## Equations
 You can enter equations and inequalities in two ways:
 - by typing using the names of the invariants
@@ -49,6 +50,7 @@ EE(G)+diam(comp(ℓ(G)) > ln(λ₂(G))+1
 <h4 align="center">
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/wizard_equations.gif" width="800">
 </h4>
+
 ## Conditions
 
 Conditions utilizes [Boolean Invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#boolean-invariants) to filter the graphs. You can mark a condition as:
@@ -60,6 +62,7 @@ These are also divided into structural and spectral invariants, as in numeric in
 <h4 align="center">
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/wizard_conditions.png" width="800">
 </h4>
+
 ## Method
 The program disposes of two types of filtering: 
 
@@ -68,6 +71,7 @@ The program disposes of two types of filtering:
 <h4 align="center">
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/wizard_method.png" width="800">
 </h4>
+
 ## Graph Files
 The program filter graphs in the [Graph6](https://users.cecs.anu.edu.au/~bdm/data/formats.txt) format, that stores undirected graphs in a compact manner, using only printable ASCII characters. Files in this format have text type and contain one line per graph. 
 
@@ -81,24 +85,26 @@ You don't need to know how the format works. You can use websites to create it f
 <h4 align="center">
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/wizard_input_graphs.png" width="800">
 </h4>
+
 ## Review
 
 The last step of the wizard is a review page where you can confirm the configurations you have settled up so far.
 <h4 align="center">
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/wizard_review.png" width="800">
 </h4>
-Clicking in the Start button, a Loading Screen appears, showing you the progress of the filtering. When the load finishes, you can see the [Project Window](#project-window).
+Clicking in the Start button, a Loading Screen appears, showing you the progress of the filtering. When the load finishes, you can see the [Project Window](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#project-window).
 
 -----------
 
 # Project Window
 At the Project Window, you can see the result of your filtering. 
+<h4 align="center">
+<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/project_window.gif" width="1280">
+</h4>
 
 ## Tool bar 
 On the tool bar in the top of the window, there is a combo-box with a list of the resulting graphs and their respective graph6 code. There is also two arrows to help you change from a graph to another.
-<h4 align="center">
-<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/project_window_tool_bar.png" width="1280">
-</h4>
+
 ## Docks
 The project window is divided in four docks:
 - [Visualize](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#visualize)
@@ -129,16 +135,17 @@ Clicking with the right mouse button, you will see a few options:
 - Export: opens a window with export options of the current graph
 
 ### Invariants
-where you can choose [invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#invariants) to be calculated upon the current selected graph
+This dock exhibits a check list where you can choose [invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#invariants) to be calculated upon the current selected graph at the combo-box in the [tool bar](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#tool-bar).
 
 ### Info
-displays the results of the checked invariants at Invariants dock
+Displays a table with the results of the checked invariants at [Invariants dock](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#invariants). It can be resized to better visualization of the big results.
 
 ### Dictionary
-displays a brief definition for the invariants
-## Export
+Contains a list of invariants, and displays a brief definition for them.
+
+## Export options
 ### Current graph
-You can export the current graph by click with the right mouse button in the Visualize dock, go to `Export...` option and choose the format you want, that can be:
+You can export the current graph by click with the right mouse button in the [Visualize dock](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#visualize), go to `Export...` option and choose the format you want, that can be:
 - image file (png, tif, jpg...)
 - svg
 - matplotlib window
@@ -150,6 +157,3 @@ You can also export all the graphs at once, by going to `File`>`Export all graph
 - tikz
 - graph6
 - pdf
-<h4 align="center">
-<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/project_window.gif" width="1280">
-</h4>
