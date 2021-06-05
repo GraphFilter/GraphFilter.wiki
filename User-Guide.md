@@ -133,7 +133,7 @@ Clicking with the right mouse button, you will see a few options:
 - Mouse Mode:
    - 3 button (default): you can interact with the graph using 3 mouse buttons (left button, right button and scroll wheel)
    - 1 button: you interact with the button only with the left mouse button
-- Export: opens a window with export options of the current graph
+- [Export](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#curent-graph): opens a window with export options of the current graph
 
 ### Invariants
 This dock exhibits a check list where you can choose [invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#invariants) to be calculated upon the current selected graph at the combo-box in the [tool bar](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#tool-bar).
