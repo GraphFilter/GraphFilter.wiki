@@ -7,7 +7,7 @@ They can be used in the writing of (in)equations or after filtering, to study th
 <table>
 <thead>
   <tr>
-    <th colspan="3">Structural</th>
+    <th colspan="3"><b>Structural</b></th>
   </tr>
 </thead>
 <tbody>
@@ -57,7 +57,7 @@ They can be used in the writing of (in)equations or after filtering, to study th
     <td></td>
   </tr>
   <tr>
-    <th colspan="3">Spectral</th>
+    <th colspan="3"><b>Spectral</b></th>
   </tr>
   <tr>
     <td> Largest A-eigenvalue  (λ₁)</td>
