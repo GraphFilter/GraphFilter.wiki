@@ -7,78 +7,110 @@ They can be used in the writing of (in)equations or after filtering, to study th
 <table>
 <thead>
   <tr>
-    <th colspan="2"> Estrutural</th>
-    <th> Espectral </th>
+    <th colspan="3">Structural</th>
   </tr>
 </thead>
 <tbody>
   <tr>
-    <td> Chromatic number </td>
-    <td> Maximum degree </td>
-    <td> Largest M-eigenvalue   </td>
+    <td> Chromatic number (χ)</td>
+    <td>   Matching number (ν)</td>
+    <td>   Radius (r)</td>
   </tr>
   <tr>
-    <td>   Number of   vertices   </td>
-    <td>   Minimum degree   </td>
-    <td>   Estrada index   </td>
+    <td>   Number of   vertices (n)   </td>
+    <td>   Number of components (w)   </td>
+    <td>   Vertex   connectivity (ϰ)   </td>
   </tr>
   <tr>
-    <td>   Number of edges   </td>
-    <td>   Average degree   </td>
-    <td>   Number of main M-eigenvalues   </td>
+    <td>   Number of edges (Е)   </td>
+    <td>   Degree regularity (dᵣ)   </td>
+    <td>   Edge connectivity (λ)</td>
   </tr>
   <tr>
-    <td>   Clique number   </td>
-    <td>   Vertex cover number   </td>
-    <td>   Second Largest M-eigenvalue   </td>
+    <td>   Clique number (ω)</td>
+    <td> Maximum degree (Δ)</td>
+    <td>   Minimum edge cover number (mec)  </td>
   </tr>
   <tr>
-    <td>   Independence   number   </td>
-    <td>   Diameter   </td>
-    <td>   Nullity   </td>
+    <td>   Independence   number (⍺)  </td>
+    <td>   Minimum degree (ẟ)  </td>
+    <td>   Number of   triangles (Τ)  </td>
   </tr>
   <tr>
-    <td>   Total domination   number    </td>
-    <td>   Radius   </td>
-    <td>   Rank of matrix M   </td>
+    <td>   Total domination   number (Ɣₜ)    </td>
+    <td>   Average degree (dₐ)   </td>
+    <td>   Wiener Index (W)   </td>
   </tr>
   <tr>
-    <td>   Domination number   </td>
-    <td>   Vertex   connectivity   </td>
-    <td>   Algebraic   connectivity   </td>
+    <td>   Domination number (Ɣ)   </td>
+    <td>   Vertex cover number (τ)   </td>
+    <td>   Number of Spanning trees (ʈ)   </td>
   </tr>
   <tr>
-    <td>   Connected   domination number   </td>
-    <td>   Edge connectivity   </td>
-    <td>   M-Energy   </td>
+    <td>   Connected   domination number (Ɣc)   </td>
+    <td>   Diameter (diam)   </td>
+    <td>   Density (Ɗ)   </td>
   </tr>
   <tr>
-    <td>   Girth   </td>
-    <td>   Minimum edge   cover number   </td>
-    <td>   Determinant of   matrix M   </td>
+    <td>   Girth (ɡ)</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
-    <td>   Matching number   </td>
-    <td>   Number of   triangles   </td>
-    <td>       </td>
+    <td colspan="3">Spectral</td>
   </tr>
   <tr>
-    <td>   Number of components   </td>
-    <td>   Wiener Index   </td>
-    <td>       </td>
+    <td> Largest A-eigenvalue  (λ₁)</td>
+    <td>Algebraic connectivity (ac)</td>
+    <td>Rank Adjacency matrix (rankA)</td>
   </tr>
   <tr>
-    <td>   Degree regularity   </td>
-    <td>   Number of Spanning   trees   </td>
-    <td>       </td>
+    <td> Largest L-eigenvalue (μ₁)</td>
+    <td>Estrada index (EE)</td>
+    <td>Rank Laplacian Matrix (rankL)</td>
   </tr>
   <tr>
-    <td>       </td>
-    <td>   Density   </td>
-    <td>       </td>
+    <td> Largest Q-eigenvalue (q₁)</td>
+    <td>Nullity (η)</td>
+    <td>Rank Signless Laplacian (rankQ)</td>
   </tr>
   <tr>
-     <td colspan="3">Where the matrix M can be: <br>Adjacency, Laplacian, Signless Laplacian, Normalized Laplacian or Distance.</td>
+    <td> Largest N-eigenvalue (μⁿ₁)</td>
+    <td>Adjacency Energy (Ea)</td>
+    <td>Rank Distance Matrix (rankD)</td>
+  </tr>
+  <tr>
+    <td> Largest D-eigenvalue (Θ₁)   </td>
+    <td>Laplacian Energy (El)</td>
+    <td>Rank Normalized Laplacian Matrix ()</td>
+  </tr>
+  <tr>
+    <td> Second largest A-eigenvalue (λ₂)   </td>
+    <td> Signless Laplacian Energy (Eq)</td>
+    <td>Determinant Adjacency (detA)</td>
+  </tr>
+  <tr>
+    <td> Second largest L-eigenvalue (μ₂)   </td>
+    <td>Distance Energy (Ed)</td>
+    <td>Determinant Laplacian matrix (detL)</td>
+  </tr>
+  <tr>
+    <td> Second largest Q-eigenvalue (q₂)   </td>
+    <td>Number main A-eigenvalues (mainA)</td>
+    <td>Determinant Signless Laplacian (detQ)</td>
+  </tr>
+  <tr>
+    <td> Second largest N-eigenvalue (μⁿ₂)   </td>
+    <td>Number main D-eigenvalues (mainD)</td>
+    <td>Determinant Distance Matrix (detD)</td>
+  </tr>
+  <tr>
+    <td> Second largest D-eigenvalue (Θ₂)   </td>
+    <td>Number main Q-eigenvalues (mainQ)</td>
+    <td>Determinant Normalized Laplacian (detN)</td>
+  </tr>
+  <tr>
+    <td colspan="3">Where the matrix M can be: <br>Adjacency, Laplacian, Signless Laplacian, Normalized Laplacian or Distance.</td>
   </tr>
 </tbody>
 </table>
