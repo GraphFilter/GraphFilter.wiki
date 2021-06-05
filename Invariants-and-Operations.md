@@ -82,7 +82,7 @@ They can be used in the writing of (in)equations or after filtering, to study th
   <tr>
     <td> Largest D-eigenvalue (Θ₁)   </td>
     <td>Laplacian Energy (El)</td>
-    <td>Rank Normalized Laplacian Matrix ()</td>
+    <td>Rank Normalized Laplacian Matrix (rankN)</td>
   </tr>
   <tr>
     <td> Second largest A-eigenvalue (λ₂)   </td>
