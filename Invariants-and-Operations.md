@@ -57,7 +57,7 @@ They can be used in the writing of (in)equations or after filtering, to study th
     <td></td>
   </tr>
   <tr>
-    <td colspan="3">Spectral</td>
+    <th colspan="3">Spectral</th>
   </tr>
   <tr>
     <td> Largest A-eigenvalue  (λ₁)</td>
@@ -108,9 +108,6 @@ They can be used in the writing of (in)equations or after filtering, to study th
     <td> Second largest D-eigenvalue (Θ₂)   </td>
     <td>Number main Q-eigenvalues (mainQ)</td>
     <td>Determinant Normalized Laplacian (detN)</td>
-  </tr>
-  <tr>
-    <td colspan="3">Where the matrix M can be: <br>Adjacency, Laplacian, Signless Laplacian, Normalized Laplacian or Distance.</td>
   </tr>
 </tbody>
 </table>
