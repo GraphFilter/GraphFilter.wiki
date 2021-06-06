@@ -61,7 +61,7 @@ To use the virtual environment, run:
 ```
 The terminal will show you that you are inside the virtual environment somehow, usually with a flag (venv) above the insert line.  
 
-## Install required libraries
+## Required libraries
 
 Preferably using the virtual environment, install the project requirements:
 
@@ -165,4 +165,39 @@ pyinstaller app.spec
 ```
 And then you will see that two folders were created inside the project structure: `build` and `dist`.  
 Inside `dist` will be an executable file that runs the program.
+
+## Installing
+
+
+## Linux
+
+### Step 1:
+From a terminal, go to the location where you downloaded the file:
+```bash
+cd path/to/download
+```
+### Step 2:
+Extract the following command to extract the file:
+
+```bash
+tar -xzvf GraphFilterLinux.tar.gz
+```
+This will extract to the same folder you placed the original file.  
+If you want to change directory, run:
+
+```bash
+tar -xzvf GraphFilterLinux.tar.gz -C /path/to/another/directory
+```
+
+### Step 3:
+Enter the extracted GraphFilter directory:
+```bash
+cd GraphFilter
+```
+
+### Step 4:
+Launch the program
+```bash
+./GraphFilter
+```
 
