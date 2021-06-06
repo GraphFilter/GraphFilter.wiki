@@ -230,32 +230,41 @@ Install it and when the program opens, choose the New File option to open the Sc
 
 ### Inno Setup
 
-- **Application Information**:
-   - Application name: Graph Filter
-   - Application version: 2.0
-   - Application publisher: Graph Filter
-   - Application website: http://sistemas.jf.ifsudestemg.edu.br/graphfilter/home
-- **Application Folder**:
-   - Check `Allow user to change the application folder`
-- **Application Files**:
-   - `Application main executable file`: choose the exe located in the `dist/GraphFilter` folder from the build
-   - `Other application files`: Add the `dist/GraphFilter` folder and subfolders
-- **Application File Association**:
-   - Uncheck `Associate a file type to the main executable`
-- **Application Shortcuts**:
-   - Leave default options
-- **Application Documentation**:
-   - License file must be `LICENSE` from the root folder of the Graph Filter 
-- **Setup Install Mode**:
-   - `Administrative install mode (install for all users)
-- **Setup Languages**:
-   - Check English and Brazilian Portuguese
-- ** Compiler Settings**:
-   - You can create and select a folder to place the installer executable in `Custom compiler output folder` 
-   - `Compiler output base file name:` Graph Filter
-   - `Custom setup icon file:` must be `hexagon.ico` inside `GraphFilter/resources/icons/`
-- **Inno Setup Processor**
-   - Leave default options
+**Application Information**  
+- Application name: Graph Filter
+- Application version: 2.0
+- Application publisher: Graph Filter
+- Application website: http://sistemas.jf.ifsudestemg.edu.br/graphfilter/home
+
+**Application Folder**    
+Check `Allow user to change the application folder`
+
+**Application Files**   
+- `Application main executable file`: choose the exe located in the `dist/GraphFilter` folder from the build
+- `Other application files`: Add the `dist/GraphFilter` folder and subfolders
+
+**Application File Association**:  
+Uncheck `Associate a file type to the main executable`
+
+**Application Shortcuts**:  
+Leave default options
+
+**Application Documentation**:  
+License file must be `LICENSE` from the root folder of the Graph Filter 
+
+**Setup Install Mode**:  
+`Administrative install mode (install for all users)
+
+**Setup Languages**:  
+Check English and Brazilian Portuguese
+
+**Compiler Settings**:  
+- You can create and select a folder to place the installer executable in `Custom compiler output folder` 
+- `Compiler output base file name:` Graph Filter
+- `Custom setup icon file:` must be `hexagon.ico` inside `GraphFilter/resources/icons/`
+
+**Inno Setup Processor**  
+Leave default options
 
 After that you can finish the setup. If didn't select another folder to `Compiler output base file name`, you must see an `Output` folder in the same location you save the .inn script file.
 
@@ -276,6 +285,7 @@ Execute the `GraphFilter.exe` to open the installation tool.
 Follow the installation steps:
 - Choose preferred language: Brazilian Portuguese or English
 - Read and accept the license agreement
+- Select destination location where Graph Filter will be installed
 - Choose if you want or not create a desktop shortcut
 - Review the installation options
 - Finish install
