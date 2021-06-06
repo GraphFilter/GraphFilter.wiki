@@ -1,4 +1,4 @@
-## Setup
+# Setup
 
 To run and edit the project, be sure to have installed in your computer the following software:
 
@@ -7,7 +7,7 @@ To run and edit the project, be sure to have installed in your computer the foll
 - A code editor
 - [Git](https://git-scm.com/downloads) (optional)
 
-## Cloning
+# Cloning
 
 To clone this repo using git, using the terminal, go to a folder where you want the project to be and run:
 
@@ -15,11 +15,11 @@ To clone this repo using git, using the terminal, go to a folder where you want 
 git clone https://github.com/GraphFilter/GraphFilter.git
 ```
 
-## Downloading
+# Downloading
 
 You can download the source code from a [release](https://github.com/GraphFilter/GraphFilter/releases).
 
-## Virtual Environment
+# Virtual Environment
 
 A virtual environment is a place where you can add and modify libraries installations separated from your local Python. Using a virtual environment helps to maintain the applications isolated, since each application utilizes its own version of a library and has different packages as well.
 
@@ -61,7 +61,7 @@ To use the virtual environment, run:
 ```
 The terminal will show you that you are inside the virtual environment somehow, usually with a flag (venv) above the insert line.  
 
-## Required libraries
+# Required libraries
 
 Preferably using the virtual environment, install the project requirements:
 
@@ -71,7 +71,7 @@ pip install -r requirements.txt
 
 You can also install the libraries using your local python. However, the virtual environment will prevent you to install the libs in the local computer, and it will be available only on the project scope, avoiding conflicting versions of the libs. But you have to remember to always activate the virtual environment before running or editing.
 
-## Adding Libraries
+# Adding Libraries
 
 To install a new library, inside the virtual environment, run the command:
 ```
@@ -84,17 +84,17 @@ At the ```cmd```, run:
 pip freeze > requirements.txt
 ```
 
-## Running
+# Running
 
 To see the project running, inside the virtual environment at ```cmd```, run:
 ```
 python app.py
 ```
 
-## Building
+# Building
 To build the project, PyInstaller will be required. You can use it directly from the virtual environment.
 
-### Simpleeval modification
+## Simpleeval modification
 
 Simpleeval has a problem when building that throws an error because there is a method missing in the source code. To solve this, navigate to the `simpleeval.py` file:
 
@@ -120,7 +120,7 @@ DISALLOW_FUNCTIONS = { .... }
 > This solves the problem, but it's not a good practice. An [issue was opened](https://github.com/danthedeckie/simpleeval/issues/88) in the GitHub's simpleeval to inform them about the problem.
 
 
-### Create a spec file
+## Create a spec file
 The spec file tells PyInstaller how to build the project, setting up some configurations.  
 There is a command that creates a file with a template based on the options we give:  
 - ``` -i [path]  ``` : add a icon to the executable file that its in the given path
@@ -166,7 +166,53 @@ coll = COLLECT(exe,
                ...
                name='GraphFilter')
 ```
-### Run PyInstaller
+
+### Complete spec file
+```spec
+block_cipher = None
+
+added_files = [
+         ( 'resources/data', './resources/data' ),
+         ( 'resources/icons', './resources/icons' )
+         ]
+
+
+a = Analysis(['app.py'],
+             pathex=['D:\\Documentos\\GitHub\\GraphFilter.py'],
+             binaries=[],
+             datas=added_files,
+             hiddenimports=[],
+             hookspath=[],
+             runtime_hooks=[],
+             excludes=[],
+             win_no_prefer_redirects=False,
+             win_private_assemblies=False,
+             cipher=block_cipher,
+             noarchive=False)
+pyz = PYZ(a.pure, a.zipped_data,
+             cipher=block_cipher)
+exe = EXE(pyz,
+          a.scripts,
+          [],
+          exclude_binaries=True,
+          name='GraphFilter',
+          debug=False,
+          bootloader_ignore_signals=False,
+          strip=False,
+          upx=True,
+          console=False , icon='resources\\icons\\hexagon.ico')
+coll = COLLECT(exe,
+               a.binaries,
+               a.zipfiles,
+               a.datas,
+               strip=False,
+               upx=True,
+               upx_exclude=[],
+               name='GraphFilter')
+
+```
+
+## Run PyInstaller
 After configuring the spec file, run the following command:
 
 ```
@@ -175,8 +221,67 @@ pyinstaller app.spec
 And then you will see that two folders were created inside the project structure: `build` and `dist`.  
 Inside `dist` will be an executable file that runs the program.
 
-## Installing
+# Distributing
+Here will be described the steps after building to create compacted files to each Operational System.
 
+## Windows
+First will be create an Installer using [Inno Setup Compiler](https://jrsoftware.org/isdl.php). 
+Install it and when the program opens, choose the New File option to open the Script Wizard.  
+
+### Inno Setup
+
+- **Application Information**:
+   - Application name: Graph Filter
+   - Application version: 2.0
+   - Application publisher: Graph Filter
+   - Application website: http://sistemas.jf.ifsudestemg.edu.br/graphfilter/home
+- **Application Folder**:
+   - Check `Allow user to change the application folder`
+- **Application Files**:
+   - `Application main executable file`: choose the exe located in the `dist/GraphFilter` folder from the build
+   - `Other application files`: Add the `dist/GraphFilter` folder and subfolders
+- **Application File Association**:
+   - Uncheck `Associate a file type to the main executable`
+- **Application Shortcuts**:
+   - Leave default options
+- **Application Documentation**:
+   - License file must be `LICENSE` from the root folder of the Graph Filter 
+- **Setup Install Mode**:
+   - `Administrative install mode (install for all users)
+- **Setup Languages**:
+   - Check English and Brazilian Portuguese
+- ** Compiler Settings**:
+   - You can create and select a folder to place the installer executable in `Custom compiler output folder` 
+   - `Compiler output base file name:` Graph Filter
+   - `Custom setup icon file:` must be `hexagon.ico` inside `GraphFilter/resources/icons/`
+- **Inno Setup Processor**
+   - Leave default options
+
+After that you can finish the setup. If didn't select another folder to `Compiler output base file name`, you must see an `Output` folder in the same location you save the .inn script file.
+
+### Compacting
+Use any [compacting tool](https://www.win-rar.com/start.html?&L=0) to transform the .exe generated by [Inno Setup](https://github.com/GraphFilter/GraphFilter/wiki/Configurations#inno-setup) in a .zip
+
+# Installing
+
+## Windows
+
+### Step 1:
+Go to the location where you download the file, and extract the .zip file using an [extracting tool](https://www.win-rar.com/start.html?&L=0).
+
+### Step 2:
+Execute the `GraphFilter.exe` to open the installation tool.
+
+### Step 3:
+Follow the installation steps:
+- Choose preferred language: Brazilian Portuguese or English
+- Read and accept the license agreement
+- Choose if you want or not create a desktop shortcut
+- Review the installation options
+- Finish install
+
+### Step 4:
+Execute the program from the application shortcut
 
 ## Linux
 
