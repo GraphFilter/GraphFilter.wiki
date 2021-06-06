@@ -41,12 +41,14 @@ This page also has the following features:
 > Half of the chromatic number of the line graph is less than or equal to the floor of the greatest Laplacian eigenvalue plus the constant 1 minus π squared 
 
 ```
-EE(G)+diam(comp(ℓ(G)) > ln(λ₂(G))+1
+EE(G)+diam(comp(ℓ(G)) > ln(λ₂(G))
 ```
-
+> Estrada index of the graph plus the diameter of the complement graph is greater than the logarithm (euler) of the second largest eigenvalue of the graph 
 ```
 Δ(G) > 5 AND r(Ƙ(G)) == diam(G) AND Е(G) > 10
 ```
+> Maximum graph degree greater than 5 *AND* radius of graph clique coincides with graph diameter *AND* the graph has at least 10 edges.
+
 <h4 align="center">
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/wizard_equations.gif" width="800">
 </h4>
