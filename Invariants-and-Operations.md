@@ -2,12 +2,12 @@
 Invariants are graph properties that depends only on the abstract structure, not on particular labeling or drawings of the graph. Examples include the number of vertices and the number of edges.
 Here we list all the graph operations and invariants already inserted in the project, with the respective library used for implementation.
 
-### Numeric Invariants
+## Numeric Invariants
 They can be used in the writing of (in)equations or after filtering, to study the output graphs.
 <table>
 <thead>
   <tr>
-    <th colspan="3"><b>Structural</b></th>
+    <th colspan="6"><h4>Structural</h4></th>
   </tr>
 </thead>
 <tbody>
@@ -56,9 +56,16 @@ They can be used in the writing of (in)equations or after filtering, to study th
     <td></td>
     <td></td>
   </tr>
-  <tr>
-    <th colspan="3"><b>Spectral</b></th>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+    <th colspan="3"><h4>Spectral</h4></th>
   </tr>
+</thead>
+<tbody>
   <tr>
     <td> Largest A-eigenvalue  (λ₁)</td>
     <td>Algebraic connectivity (ac)</td>
@@ -114,59 +121,63 @@ They can be used in the writing of (in)equations or after filtering, to study th
 
 To build the in(equations) the user can calculate the numeric invariants not only in the graph, but can also use the **line graph** and **complement** 
 
-### Boolean Invariants
+## Boolean Invariants
 They can be used in the conditions or after filtering, to study the output graphs.
 
 <table>
 <thead>
   <tr>
-    <th colspan="2">   Estrutural   </th>
-    <th>   Espectral*   </th>
+    <th colspan="3"><h4>Structural</h4></th>
   </tr>
 </thead>
 <tbody>
   <tr>
     <td>Planar</td>
-    <td>   Regular   </td>
-    <td>   Some M-eigenvalue integer    </td>
+    <td>Regular</td>
+    <td>Connected</td>
   </tr>
   <tr>
-    <td> Connected    </td>
-    <td>   Claw-free   </td>
-    <td>   A-integral   </td>
+    <td>Biconnected</td>
+    <td>Tree</td>
+    <td>Bipartite</td>
   </tr>
   <tr>
-    <td> Biconnected    </td>
-    <td>   Tree   </td>
-    <td>   Largest   M-eigenvalue is integer   </td>
+    <td>Self-complementary</td>
+    <td>Eulerian</td>
+    <td>Cubic</td>
   </tr>
   <tr>
-    <td>   Bipartite    </td>
-    <td>   Self-complementary   </td>
-    <td>   Matrix M is   invertible   </td>
+    <td>Chordal</td>
+    <td>Has bridge</td>
+    <td>Triangle-free</td>
   </tr>
   <tr>
-    <td>   Eulerian    </td>
-    <td>   Cubic    </td>
-    <td>       </td>
-  </tr>
-  <tr>
-    <td>   Chordal    </td>
-    <td>   Has bridge   </td>
-    <td>       </td>
-  </tr>
-  <tr>
-    <td>   Triangle-free   </td>
-    <td>   Regular   transmission   </td>
-    <td>       </td>
-  </tr>
-  <tr>
-    <td colspan="3">Where the matrix M can be: <br>Adjacency, Laplacian, Signless Laplacian, Normalized Laplacian or Distance.</td>
+    <td>Regular Transmission</td>
+    <td></td>
+    <td></td>
   </tr>
 </tbody>
 </table>
 
-### Other Invariants
+<table>
+<thead>
+  <tr>
+    <th colspan="2"><h4>Spectral</h4></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Some M-eigenvalue integer</td>
+    <td>Largest M-eigenvalue is integer</td>
+  </tr>
+  <tr>
+    <td>A-integral</td>
+    <td>Matrix M is invertible</td>
+  </tr>
+</tbody>
+</table>
+
+## Other Invariants
 They are invariants that are neither numeric nor boolean, but can be used to study the graphs returned in the filtering.
 
 <table>
@@ -224,3 +235,12 @@ These are basic operations that are applied to a single graph and return another
 | Line Graph           |
 | Clique Maximal       |
 | Graph                |
+
+> ##### Where the matrix M can be:
+> - Adjacency
+> - Laplacian
+> - Signless Laplacian
+> - Normalized Laplacian 
+> - Distance
+
+<table>
