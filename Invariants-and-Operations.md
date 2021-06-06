@@ -162,7 +162,7 @@ They can be used in the conditions or after filtering, to study the output graph
 <table>
 <thead>
   <tr>
-    <th colspan="2"><h4>Spectral</h4></th>
+    <th colspan="2"><h4><a href="#where-the-matrix-m-can-be">Spectral *</a></h4></th>
   </tr>
 </thead>
 <tbody>
@@ -183,33 +183,39 @@ They are invariants that are neither numeric nor boolean, but can be used to stu
 <table>
 <thead>
   <tr>
-    <th>Espectrais </th>
-    <th>Estruturais</th>
+    <th colspan="2"><h4>Structural</h4></th>
   </tr>
 </thead>
 <tbody>
   <tr>
-    <td>M-Matrix </td>
     <td>Dominating Set</td>
-  </tr>
-  <tr>
-    <td>M-Spectrum</td>
     <td>Maximum Matching Set</td>
   </tr>
   <tr>
-    <td>M-Eigenvectors</td>
     <td>Maximum Clique</td>
-  </tr>
-  <tr>
-    <td> </td>
     <td>Maximum Independent Set</td>
   </tr>
   <tr>
-    <td> </td>
     <td>Minimum edge cover (set)</td>
+    <td></td>
+  </tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+  <tr>
+    <th colspan="2"><h4><a href="#where-the-matrix-m-can-be">Spectral *</a></h4></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>M-Matrix</td>
+    <td>M-Spectrum</td>
   </tr>
   <tr>
-    <td colspan="3">Where the matrix M can be: <br>Adjacency, Laplacian, Signless Laplacian, Normalized Laplacian or Distance.</td>
+    <td>M-Eigenvectors</td>
+    <td></td>
   </tr>
 </tbody>
 </table>
@@ -227,14 +233,28 @@ You can also use several usual functions in mathematics:
 |               | Power      |                   |            |           |           | Less or Equal Than    |
 |               |            |                   |            |           |           | Greater or Equal Than |
 
-### Graph Operations
+## Graph Operations
 These are basic operations that are applied to a single graph and return another graph.
-|Graph Operations      |
-|:--------             |
-| Complementary Graph  |
-| Line Graph           |
-| Clique Maximal       |
-| Graph                |
+
+<table>
+<thead>
+  <tr>
+    <th colspan="2">Graph Operations</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Complementary Graph</td>
+    <td>Line Graph</td>
+  </tr>
+  <tr>
+    <td>Clique Maximal</td>
+    <td>Graph</td>
+  </tr>
+</tbody>
+</table>
+
+------
 
 > ##### Where the matrix M can be:
 > - Adjacency
