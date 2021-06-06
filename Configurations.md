@@ -157,6 +157,15 @@ exe = EXE(pyz,
           ...
           name='GraphFilter',
 ```
+
+### Change exported name folder
+In the ```app.spec```, change the name of the resulting folder:
+
+```spec
+coll = COLLECT(exe,
+               ...
+               name='GraphFilter')
+```
 ### Run PyInstaller
 After configuring the spec file, run the following command:
 
