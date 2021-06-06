@@ -23,8 +23,8 @@ For a better visualization, when you type an invariant name, the text is convert
 
 The buttons are organized into tabs, divided into the following sections:
 
-- [**Numeric Structural Invariants**](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#numeric-invariants), directly related to the structural properties of the graph.
-- [**Numeric Spectral Invariants**](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#numeric-invariants), directly related to the spectral properties of the graph. That is, they are related to matrices and eigenvalues in graphs.
+- [**Numeric Structural Invariants**](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#structural), directly related to the structural properties of the graph.
+- [**Numeric Spectral Invariants**](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#spectral), directly related to the spectral properties of the graph. That is, they are related to matrices and eigenvalues in graphs.
 - [**Graph Operations**](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#graph-operations) are used by the invariants of the previous tabs, and can be applied to the graphs of the input files or in some operation of the graph. 
 - [**Math Operations**](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#math-operations) are common operations in mathematics
 
@@ -58,7 +58,7 @@ Conditions utilizes [Boolean Invariants](https://github.com/GraphFilter/GraphFil
 - `False`, if you want the condition to not be satisfied;
 - `Unchecked`, so that condition will be irrelevant in the filter.
 
-These are also divided into structural and spectral invariants, as in numeric invariants.
+These are also divided into [structural](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#structural-1) and [spectral](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#spectral-) invariants, as in numeric invariants.
 <h4 align="center">
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/wizard_conditions.png" width="800">
 </h4>
