@@ -153,7 +153,7 @@ They can be used in the conditions or after filtering, to study the output graph
   </tr>
   <tr>
     <td>Regular Transmission</td>
-    <td></td>
+    <td>Claw-free</td>
     <td></td>
   </tr>
 </tbody>
