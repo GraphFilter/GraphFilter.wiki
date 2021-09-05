@@ -33,32 +33,19 @@ python -m venv ./venv
 
 After that you should see a venv directory.
 
-To run commands using venv, navigate to find the `activate` file:
-#### Windows:
-```
-GraphFilter
-│   ...
-│   app.py
-│   ...
-└─── venv
-     └─── Scripts
-         │   activate
+To use the virtual environment, run:
+
+#### Windows
+
+```bash
+./venv/bin/activate
 ```
 
-#### Linux:
-```
-GraphFilter
-│   ...
-│   app.py
-│   ...
-└─── venv
-     └─── bin
-         │   activate
-```
-To use the virtual environment, run:
+#### Linux
 ```bash
-./activate
+source ./venv/bin/activate
 ```
+
 The terminal will show you that you are inside the virtual environment somehow, usually with a flag (venv) above the insert line.  
 
 # Required libraries
