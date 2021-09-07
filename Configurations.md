@@ -81,32 +81,6 @@ python app.py
 # Building
 To build the project, PyInstaller will be required. You can use it directly from the virtual environment.
 
-## Simpleeval modification
-
-Simpleeval has a problem when building that throws an error because there is a method missing in the source code. To solve this, navigate to the `simpleeval.py` file:
-
-#### Windows
-```
-venv/Lib/site-packages/simpleeval.py
-```
-
-#### Linux
-```
-venv/lib/python3.8/site-packages/simpleeval.py
-```
-> The python version may be different than 3.8
-
-And above the line that declares `DISALLOW_FUNCTIONS`, add the empty `help` method:
- 
-```python
-def help():
-  pass
-
-DISALLOW_FUNCTIONS = { .... }
-```
-> This solves the problem, but it's not a good practice. An [issue was opened](https://github.com/danthedeckie/simpleeval/issues/88) in the GitHub's simpleeval to inform them about the problem.
-
-
 ## Create a spec file
 The spec file tells PyInstaller how to build the project, setting up some configurations.  
 There is a command that creates a file with a template based on the options we give:  
