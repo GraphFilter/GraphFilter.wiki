@@ -56,7 +56,7 @@ Preferably using the virtual environment, install the project requirements:
 pip install -r requirements.txt
 ```
 
-You can also install the libraries using your local python. However, the virtual environment will prevent you to install the libs in the local computer, and it will be available only on the project scope, avoiding conflicting versions of the libs. But you have to remember to always activate the virtual environment before running or editing.
+You can also install the libraries using your local python. However, the virtual environment will prevent you to install the libs in your local computer, and it will be available only on the project scope, avoiding conflicting versions of the libs. But you have to remember to always activate the virtual environment before running or editing.
 
 # Adding Libraries
 
@@ -81,27 +81,50 @@ python app.py
 # Building
 To build the project, PyInstaller will be required. You can use it directly from the virtual environment.
 
-## Create a spec file
-The spec file tells PyInstaller how to build the project, setting up some configurations.  
-Some options are interesting to add when creating the spec file of this project:  
-- ``` --icon <path/FILE.ico> ``` or ``` --icon <path/FILE.icns> ```: add a icon to the executable file that its in the given path
-- ``` --windowed  ``` : create a windowed application without showing the console
-- ``` --added-files "<path/to/file/or/folder>:<path/where/will/be/placed/in/bundle>" ```: is to add files needed in the application
-- ``` --one-file ```: creates a one file executable
-- ``` --name <name_of_app ```: name to assign to the final executable
+## Options 
+
+Some options are interesting to add when creating the spec file or executing PyInstaller:  
+| OPTION                                       | Windows | Mac  | Linux  |  DESCRIPTION                                                  |
+| ----                                         | :-----: | :--: | :---:  |  ---------                                                   |
+| ``` --icon <path/FILE.ico> ```               | ✔️ | ❌ | ✔️          | add a icon to the executable file that its in the given path |
+| ``` --icon <path/FILE.icns> ```              | ❌ | ✔️ | ❌          | add a icon to the executable file that its in the given path |
+| ``` --windowed  ```                          | ✔️ | ✔️ | ✔️          | create a windowed application without showing the console    |
+| ``` --added-files "<path/folder>:<path>" ``` | ❌ | ✔️ | ✔️          | add files needed in the application                          |
+| ``` --added-files "<path/folder>;<path>" ``` | ✔️ | ❌ | ❌          | add files needed in the application                          |
+| ``` --one-file ```                           | ✔️ | ✔️ | ✔️          | creates a one file executable                                |
+| ``` --name <name_of_app> ```                 | ✔️ | ✔️ | ✔️          | name to assign to the final executable                       |
+
+
+## Creating spec file
 
 To create the spec file, run the following command:
+
+### Windows 
 ```bash
-pyi-makespec --icon resources/icons/hexagon.ico --icon resources/icons/hexagon.icns --windowned --added-files "resources/data:./resources/data" --added-files "resources/icons:./resources/icons" --name GraphFilter app.py
+pyi-makespec --icon .\resources\icons\hexagon.ico --windowed --add-data ".\resources\data;resources\data" --add-data ".\resources\icons;resources\icons" --name GraphFilter --onefile app.py
 ```
-This will create an ```app.spec``` file.
+
+### Linux 
+```bash
+pyi-makespec --icon .\resources\icons\hexagon.ico --windowed --add-data "./resources/data:resources/data" --add-data "./resources/icons:resources/icons" --name GraphFilter --onefile app.py
+```
+
+### Mac 
+```bash
+pyi-makespec --icon .\resources\icons\hexagon.icns --windowed --add-data "./resources/data:resources/data" --add-data "./resources/icons:resources/icons" --name GraphFilter --onefile app.py
+```
+
+This will create an ```GraphFilter.spec``` file.
+
+> Create a spec file it's useful because it's easier to change some configuration in the file instead of the command line, since it has too many options.
 
 ## Run PyInstaller
 After creating the spec file, run the following command:
 
+```bash
+pyinstaller GraphFilter.spec
 ```
-pyinstaller app.spec
-```
+
 And then you will see that two folders were created inside the project structure: `build` and `dist`.  
 Inside `dist` will be an executable file that runs the program.
 
