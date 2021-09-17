@@ -41,12 +41,12 @@ To use the virtual environment, run:
 ./venv/bin/activate
 ```
 
-#### Linux
+#### Linux or MacOS
 ```bash
 source ./venv/bin/activate
 ```
 
-The terminal will show you that you are inside the virtual environment somehow, usually with a flag (venv) above the insert line.  
+> The terminal will show you that you are inside the virtual environment somehow, usually with a flag (venv) above the insert line.  
 
 # Required libraries
 
@@ -83,98 +83,21 @@ To build the project, PyInstaller will be required. You can use it directly from
 
 ## Create a spec file
 The spec file tells PyInstaller how to build the project, setting up some configurations.  
-There is a command that creates a file with a template based on the options we give:  
-- ``` -i [path]  ``` : add a icon to the executable file that its in the given path
-- ``` -w  ``` : create a windowned application without showing the console
+Some options are interesting to add when creating the spec file of this project:  
+- ``` --icon <path/FILE.ico> ``` or ``` --icon <path/FILE.icns> ```: add a icon to the executable file that its in the given path
+- ``` --windowed  ``` : create a windowed application without showing the console
+- ``` --added-files "<path/to/file/or/folder>:<path/where/will/be/placed/in/bundle>" ```: is to add files needed in the application
+- ``` --one-file ```: creates a one file executable
+- ``` --name <name_of_app ```: name to assign to the final executable
 
 To create the spec file, run the following command:
 ```bash
-pyi-makespec -i resources/icons/hexagon.ico -w app.py
+pyi-makespec --icon resources/icons/hexagon.ico --icon resources/icons/hexagon.icns --windowned --added-files "resources/data:./resources/data" --added-files "resources/icons:./resources/icons" --name GraphFilter app.py
 ```
 This will create an ```app.spec``` file.
 
-### Add files to spec
-The program needs some files in a determinate path that cannot be bundled, and we need to add them in the spec file.  
-
-Inside the ```app.spec``` file, declare a variable to map the files required, and set `datas` inside `a` to reference this variable:
-
-```spec
-added_files = [
-         ( 'resources/data', './resources/data' ),
-         ( 'resources/icons', './resources/icons' )
-         ]
-a = Analysis(['app.py'],
-             ...
-             datas=added_files,
-
-```
-
-### Change executable name
-
-In the same ```app.spec``` file, change the name of the outputted executable file:
-
-```spec
-exe = EXE(pyz,
-          ...
-          name='GraphFilter',
-```
-
-### Change exported name folder
-In the ```app.spec```, change the name of the resulting folder:
-
-```spec
-coll = COLLECT(exe,
-               ...
-               name='GraphFilter')
-```
-
-### Complete spec file
-```spec
-block_cipher = None
-
-added_files = [
-         ( 'resources/data', './resources/data' ),
-         ( 'resources/icons', './resources/icons' )
-         ]
-
-
-a = Analysis(['app.py'],
-             pathex=['D:\\Documentos\\GitHub\\GraphFilter.py'],
-             binaries=[],
-             datas=added_files,
-             hiddenimports=[],
-             hookspath=[],
-             runtime_hooks=[],
-             excludes=[],
-             win_no_prefer_redirects=False,
-             win_private_assemblies=False,
-             cipher=block_cipher,
-             noarchive=False)
-pyz = PYZ(a.pure, a.zipped_data,
-             cipher=block_cipher)
-exe = EXE(pyz,
-          a.scripts,
-          [],
-          exclude_binaries=True,
-          name='GraphFilter',
-          debug=False,
-          bootloader_ignore_signals=False,
-          strip=False,
-          upx=True,
-          console=False , icon='resources\\icons\\hexagon.ico')
-coll = COLLECT(exe,
-               a.binaries,
-               a.zipfiles,
-               a.datas,
-               strip=False,
-               upx=True,
-               upx_exclude=[],
-               name='GraphFilter')
-
-```
-
 ## Run PyInstaller
-After configuring the spec file, run the following command:
+After creating the spec file, run the following command:
 
 ```
 pyinstaller app.spec
