@@ -16,6 +16,8 @@ To use the virtual environment, run:
 .\venv\bin\activate
 ```
 
+> The terminal will show you that you are inside the virtual environment somehow, usually with a flag (venv) above the insert line. 
+
 # Building
 To build the project, PyInstaller will be required. You can use it directly from the virtual environment.
 
@@ -30,6 +32,8 @@ pyi-makespec --icon .\resources\icons\hexagon.ico --windowed --add-data ".\resou
 
 This will create an ```GraphFilter.spec``` file.
 
+> Create a spec file it's useful because it's easier to change some configuration in the file instead of the command line, since it has too many options.
+
 ## Run PyInstaller
 After creating the spec file, run the following command:
 
@@ -40,6 +44,6 @@ pyinstaller GraphFilter.spec
 And then you will see that two folders were created inside the project structure: `build` and `dist`.  
 Inside `dist` will be an executable file that runs the program.
 
-# Running
+# Executing
 
 To run the program you just need to double click the executable.
