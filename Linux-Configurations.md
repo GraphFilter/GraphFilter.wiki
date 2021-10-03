@@ -31,6 +31,8 @@ pyi-makespec --icon ./resources/icons/hexagon.ico --windowed --add-data "./resou
 
 This will create an ```GraphFilter.spec``` file.
 
+> Create a spec file it's useful because it's easier to change some configuration in the file instead of the command line, since it has too many options.
+
 ## Run PyInstaller
 After creating the spec file, run the following command:
 
@@ -49,7 +51,7 @@ Compact the `GraphFilter` file inside `dist` genereted by PyInstaller.
 tar -czvf GraphFilter-2.0.0-linux.tar.gz /dist/GraphFilter
 ```
 
-# Running
+# Executing
 
 Use the following command to extract the file:
 
