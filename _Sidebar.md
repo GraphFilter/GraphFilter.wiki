@@ -29,7 +29,6 @@
 * [Linux Configurations](https://github.com/GraphFilter/GraphFilter/wiki/Linux-Configurations)
    * [Virtual Environment](https://github.com/GraphFilter/GraphFilter/wiki/Linux-Configurations#virtual-environment)
    * [Building](https://github.com/GraphFilter/GraphFilter/wiki/Linux-Configurations#building)
-   * [Compacting](https://github.com/GraphFilter/GraphFilter/wiki/Linux-Configurations#compacting)
    * [Executing](https://github.com/GraphFilter/GraphFilter/wiki/Linux-Configurations#executing)
 * [Mac Configurations](https://github.com/GraphFilter/GraphFilter/wiki/Mac-Configurations)
    * [Virtual Environment](https://github.com/GraphFilter/GraphFilter/wiki/Mac-Configurations#virtual-environment)
