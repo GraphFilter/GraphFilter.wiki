@@ -19,7 +19,7 @@ To use the virtual environment, run:
 # Building
 To build the project, PyInstaller will be required. You can use it directly from the virtual environment.
 
-## Creating spec file
+## Create spec file
 
 To create the spec file, run the following command:
 
