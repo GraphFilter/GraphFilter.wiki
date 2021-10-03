@@ -31,6 +31,8 @@ pyi-makespec --icon ./resources/icons/hexagon.icns --windowed --add-data "./reso
 
 This will create an ```GraphFilter.spec``` file.
 
+> Create a spec file it's useful because it's easier to change some configuration in the file instead of the command line, since it has too many options.
+
 ## Run PyInstaller
 After creating the spec file, run the following command:
 
@@ -41,6 +43,6 @@ pyinstaller GraphFilter.spec
 And then you will see that two folders were created inside the project structure: `build` and `dist`.  
 Inside `dist` will be an executable file that runs the program.
 
-# Running
+# Executing
 
 To run the program you just need to double click the executable file.
