@@ -43,24 +43,12 @@ pyinstaller GraphFilter.spec
 And then you will see that two folders were created inside the project structure: `build` and `dist`.  
 Inside `dist` will be an executable file that runs the program.
 
-# Compacting
-
-Compact the `GraphFilter` file inside `dist` genereted by PyInstaller.
-
-```bash
-tar -czvf GraphFilter-2.0.0-linux.tar.gz /dist/GraphFilter
-```
-
 # Executing
 
-Use the following command to extract the file:
-
-```bash
-tar -xzvf GraphFilter-2.0.0-linux.tar.gz
-```
-
-To run the program you just need to run:
+To run the program, from the folder you downloaded the executable, you just need to run:
 
 ```bash
 ./GraphFilter
 ```
+
+or double click the file.
