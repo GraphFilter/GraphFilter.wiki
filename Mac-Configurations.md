@@ -46,3 +46,5 @@ Inside `dist` will be an executable file that runs the program.
 # Executing
 
 To run the program you just need to double click the executable file.
+
+> It might be necessary to allow foreign applications to execute in your MacOS. If you don't know how to do so, follow [these steps](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac).
