@@ -25,13 +25,3 @@ The project already had a software interface, and in C# is easy to build because
 
 ### User Interface
 As we had to re-implement the interface, we first re-design it entirely. For that, we used [Balsamiq](balsamiq.cloud) free account to mock up the screens. It was important to design the interface before actually coding it, because we could discuss if a screen was a good solution and would avoid wasting time undoing everything in case the idea turned up to be bad. It saved us a lot of time.
-
-## Credits
-
-### Financial support
-This program is financed by the [Instituto Federal Sudeste de Minas Gerais - Juiz de Fora](https://www.ifsudestemg.edu.br/juizdefora).
-
-### Contributors
-- [Átila Arueira Jones](http://lattes.cnpq.br/0512886691975427) - supervisor
-- [Lavínia Beghini de Castro](http://lattes.cnpq.br/4628343748028263) - developer of the version 2.0
-- [Denilson Paula de Oliveira Ribeiro](http://lattes.cnpq.br/3015094474391866) - developer of the version 1.0
