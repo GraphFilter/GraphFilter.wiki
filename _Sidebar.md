@@ -5,7 +5,6 @@
 
 * [Home](https://github.com/GraphFilter/GraphFilter/wiki)
    * [Development](https://github.com/GraphFilter/GraphFilter/wiki#development)
-   * [Credits](https://github.com/GraphFilter/GraphFilter/wiki#credits)
 * [User Guide](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide)
    * [Creating a New Project](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#creating-a-new-project)
    * [Project Window](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#project-window)
