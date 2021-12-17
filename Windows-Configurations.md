@@ -13,7 +13,7 @@ After that you should see a venv directory.
 To use the virtual environment, run:
 
 ```bash
-.\venv\bin\activate
+.\venv\Scripts\activate
 ```
 
 > The terminal will show you that you are inside the virtual environment somehow, usually with a flag (venv) above the insert line. 
