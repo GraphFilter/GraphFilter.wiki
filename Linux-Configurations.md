@@ -20,27 +20,26 @@ source ./venv/bin/activate
 
 # Building
 To build the project, PyInstaller will be required. You can use it directly from the virtual environment.
+> ⚠️ Linux have some problem to collect packages, in this case, PulP. That said, generating the build without an spec file is not possible.
 ```bash
-pyinstaller --icon ./resources/icons/hexagon.png --add-data "./resources/data:resources/data" --add-data "./resources/icons:resources/icons" --collect-data pulp --name GraphFilter-2.1.1-linux --onefile --clean --noconfirm --noconsole app.py
+pyinstaller --icon ./resources/icons/hexagon.png --add-data "./resources/data:resources/data" --add-data "./resources/icons:resources/icons" --collect-data pulp --onefile --clean --noconfirm --noconsole --name GraphFilter-x.x.x-linux app.py
 ```
 
 ## Create spec file
-
-To create the spec file, run the following command:
+> Create a spec file it's useful because it's easier to change some configuration in the file instead of the command line, since it has too many options.
+Alternatively, it is possible to create the spec file, which is just replace `pyinstaller` for `pyi-makespec`, removing the `--clean` and `--noconfirm` options. 
 
 ```bash
-pyi-makespec --icon ./resources/icons/hexagon.ico --windowed --add-data "./resources/data:resources/data" --add-data "./resources/icons:resources/icons" --name GraphFilter --onefile app.py
+pyi-makespec --icon ./resources/icons/hexagon.png --add-data "./resources/data:resources/data" --add-data "./resources/icons:resources/icons" --collect-data pulp  --onefile --noconsole --name GraphFilter-x.x.x-linux app.py
 ```
 
-This will create an ```GraphFilter.spec``` file.
+This will create an ```GraphFilter-x.x.x-linux.spec``` file.
+> Replace x.x.x for the version number of the release
 
-> Create a spec file it's useful because it's easier to change some configuration in the file instead of the command line, since it has too many options.
-
-## Run PyInstaller
 After creating the spec file, run the following command:
 
 ```bash
-pyinstaller GraphFilter.spec
+pyinstaller GraphFilter-x.x.x-linux.spec
 ```
 
 And then you will see that two folders were created inside the project structure: `build` and `dist`.  
