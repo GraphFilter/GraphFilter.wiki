@@ -37,7 +37,6 @@ pyi-makespec --icon .\resources\icons\hexagon.ico --add-data ".\resources\data;r
 This will create an ```GraphFilter-x.x.x-win.spec``` file.
 > Replace x.x.x for the version number of the release
 
-## Run PyInstaller
 After creating the spec file, run the following command:
 
 ```bash
@@ -45,7 +44,7 @@ pyinstaller GraphFilter-x.x.x-win.spec
 ```
 # Distributing 
 
-And then you will see that two folders were created inside the project structure: `build` and `dist`.  
+After the previous steps, you will see that two folders were created inside the project structure: `build` and `dist`.  
 Inside `dist` will be an executable file that runs the program.
 
 # Executing
