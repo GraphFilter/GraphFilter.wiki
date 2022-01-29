@@ -24,25 +24,25 @@ To build the project, PyInstaller will be required. You can use it directly from
 pyinstaller --icon ./resources/icons/hexagon.icns --add-data "./resources/data:resources/data" --add-data "./resources/icons:resources/icons" --clean --noconfirm --collect-data pulp --onefile --noconsole --name GraphFilter-x.x.x-macos app.py
 ```
 ## Create spec file
-
-To create the spec file, run the following command:
-
-```bash
-pyi-makespec --icon ./resources/icons/hexagon.icns --windowed --add-data "./resources/data:resources/data" --add-data "./resources/icons:resources/icons" --name GraphFilter --onefile app.py
-```
-
-This will create an ```GraphFilter.spec``` file.
-
 > Create a spec file it's useful because it's easier to change some configuration in the file instead of the command line, since it has too many options.
 
-## Run PyInstaller
+Alternatively, it is possible to create the spec file, which is just replace `pyinstaller` for `pyi-makespec`, removing the `--clean` and `--noconfirm` options. 
+
+```bash
+pyi-makespec --icon ./resources/icons/hexagon.icns --add-data "./resources/data:resources/data" --add-data "./resources/icons:resources/icons" --collect-data pulp --onefile --noconsole --name GraphFilter-x.x.x-macos app.py
+```
+
+This will create an ```GraphFilter-x.x.x-macos``` file.
+> Replace x.x.x for the version number of the release
+
 After creating the spec file, run the following command:
 
 ```bash
-pyinstaller GraphFilter.spec
+pyinstaller GraphFilter-x.x.x-macos
 ```
+# Distributing 
 
-And then you will see that two folders were created inside the project structure: `build` and `dist`.  
+After the previous steps, you will see that two folders were created inside the project structure: `build` and `dist`.  
 Inside `dist` will be an executable file that runs the program.
 
 # Executing
