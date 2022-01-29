@@ -21,25 +21,29 @@ To use the virtual environment, run:
 # Building
 To build the project, PyInstaller will be required. You can use it directly from the virtual environment.
 
-## Create spec file
-
-To create the spec file, run the following command:
-
-
 ```bash
-pyi-makespec --icon .\resources\icons\hexagon.ico --windowed --add-data ".\resources\data;resources\data" --add-data ".\resources\icons;resources\icons" --name GraphFilter --onefile app.py
+pyinstaller --icon .\resources\icons\hexagon.ico --add-data ".\resources\data;resources\data" --add-data ".\resources\icons;resources\icons" --clean --noconfirm --collect-data pulp --onefile --noconsole --name GraphFilter-x.x.x-win app.py
 ```
 
-This will create an ```GraphFilter.spec``` file.
-
+## Create spec file
 > Create a spec file it's useful because it's easier to change some configuration in the file instead of the command line, since it has too many options.
+
+Alternatively, it is possible to create the spec file, which is just replace `pyinstaller` for `pyi-makespec`, removing the `--clean` and `--noconfirm` options. 
+
+```bash
+pyi-makespec --icon .\resources\icons\hexagon.ico --add-data ".\resources\data;resources\data" --add-data ".\resources\icons;resources\icons" --collect-data pulp --onefile --noconsole --name GraphFilter-x.x.x-win app.py
+```
+
+This will create an ```GraphFilter-x.x.x-win.spec``` file.
+> Replace x.x.x for the version number of the release
 
 ## Run PyInstaller
 After creating the spec file, run the following command:
 
 ```bash
-pyinstaller GraphFilter.spec
+pyinstaller GraphFilter-x.x.x-win.spec
 ```
+# Distributing 
 
 And then you will see that two folders were created inside the project structure: `build` and `dist`.  
 Inside `dist` will be an executable file that runs the program.
