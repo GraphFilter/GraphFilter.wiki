@@ -20,7 +20,7 @@ source ./venv/bin/activate
 
 # Building
 To build the project, PyInstaller will be required. You can use it directly from the virtual environment.
-> ⚠️ Linux have some problem to collect packages, in this case, PulP. That said, generating the build without an spec file is not possible.
+
 ```bash
 pyinstaller --icon ./resources/icons/hexagon.png --add-data "./resources/data:resources/data" --add-data "./resources/icons:resources/icons" --collect-data pulp --onefile --clean --noconfirm --noconsole --name GraphFilter-x.x.x-linux app.py
 ```
@@ -37,19 +37,8 @@ pyi-makespec --icon ./resources/icons/hexagon.png --add-data "./resources/data:r
 This will create an ```GraphFilter-x.x.x-linux.spec``` file.
 > Replace x.x.x for the version number of the release
 
-## Issue
-Because of an issue with PyInstaller, it's necessary to add the following to the spec file, right after the creation and definition of the `a` variable:
 
-```spec
-def get_pulp_path():
-    import pulp
-    return pulp.__path__[0]
-
-a.datas += Tree(get_pulp_path(), prefix='pulp', excludes=["*.pyc"])
-```
-
-
-After creating and modifying the spec file, run the following command:
+After creating the spec file, run the following command:
 
 ```bash
 pyinstaller GraphFilter-x.x.x-linux.spec
