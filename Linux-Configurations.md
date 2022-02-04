@@ -27,6 +27,7 @@ pyinstaller --icon ./resources/icons/hexagon.png --add-data "./resources/data:re
 
 ## Create spec file
 > Create a spec file it's useful because it's easier to change some configuration in the file instead of the command line, since it has too many options.
+
 Alternatively, it is possible to create the spec file, which is just replace `pyinstaller` for `pyi-makespec`, removing the `--clean` and `--noconfirm` options. 
 
 ```bash
@@ -36,7 +37,19 @@ pyi-makespec --icon ./resources/icons/hexagon.png --add-data "./resources/data:r
 This will create an ```GraphFilter-x.x.x-linux.spec``` file.
 > Replace x.x.x for the version number of the release
 
-After creating the spec file, run the following command:
+## Issue
+Because of an issue with PyInstaller, it's necessary to add the following to the spec file, right after the creation and definition of the `a` variable:
+
+```spec
+def get_pulp_path():
+    import pulp
+    return pulp.__path__[0]
+
+a.datas += Tree(get_pulp_path(), prefix='pulp', excludes=["*.pyc"])
+```
+
+
+After creating and modifying the spec file, run the following command:
 
 ```bash
 pyinstaller GraphFilter-x.x.x-linux.spec
