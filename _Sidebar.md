@@ -14,6 +14,7 @@
       * [Boolean Invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#boolean-invariants)
       * [Other Invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#other-invariants)
    * [Operations](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#operations)
+* [Dictionary](https://github.com/GraphFilter/GraphFilter/wiki/Dictionary)
 * [General Configurations](https://github.com/GraphFilter/GraphFilter/wiki/General-Configurations)
    * [Setup](https://github.com/GraphFilter/GraphFilter/wiki/General-Configurations#setup)
    * [Cloning](https://github.com/GraphFilter/GraphFilter/wiki/General-Configurations#cloning)
