@@ -21,7 +21,7 @@ source ./venv/bin/activate
 # Building
 To build the project, PyInstaller will be required. You can use it directly from the virtual environment.
 ```bash
-pyinstaller --icon ./resources/icons/hexagon.icns --add-data "./resources/data:resources/data" --add-data "./resources/icons:resources/icons" --clean --noconfirm --collect-data pulp --onefile --noconsole --name GraphFilter-x.x.x-macos app.py
+pyinstaller --icon ./resources/icons/hexagon.icns --add-data "./resources/icons:resources/icons" --clean --noconfirm --collect-data pulp --onefile --noconsole --name GraphFilter-x.x.x-macos app.py
 ```
 ## Create spec file
 > Create a spec file it's useful because it's easier to change some configuration in the file instead of the command line, since it has too many options.
