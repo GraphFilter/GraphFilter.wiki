@@ -142,17 +142,17 @@ They can be used in the conditions or after filtering, to study the output graph
 <table>
 <thead>
   <tr>
-    <th colspan="2"><h4><a href="#where-the-matrix-m-can-be">Spectral *</a></h4></th>
+    <th colspan="2"><a href="https://divtable.com/converter/#where-the-matrix-m-can-be">Spectral *</a></th>
   </tr>
 </thead>
 <tbody>
   <tr>
-    <td>Some M-eigenvalue integer</td>
-    <td>Largest M-eigenvalue is integer</td>
+    <td>Some M-eigenvalue integer<br>M=A, L, Q, S, N, D, DL or DQ</td>
+    <td>M-integral<br>M=A, L, Q, N, S, D, DL, or DQ</td>
   </tr>
   <tr>
-    <td>A-integral</td>
-    <td>Matrix M is invertible</td>
+    <td>M-integral<br>M=A, L, Q, N, S, D, DL, or DQ</td>
+    <td>Matrix M is invertible<br>M= A, L, Q, N, D or S</td>
   </tr>
 </tbody>
 </table>
@@ -163,21 +163,29 @@ They are invariants that are neither numeric nor boolean, but can be used to stu
 <table>
 <thead>
   <tr>
-    <th colspan="2"><h4>Structural</h4></th>
+    <th colspan="2">Structural</th>
   </tr>
 </thead>
 <tbody>
   <tr>
     <td>Dominating Set</td>
-    <td>Maximum Matching Set</td>
+    <td>Eigenvector Centrality</td>
   </tr>
   <tr>
     <td>Maximum Clique</td>
-    <td>Maximum Independent Set</td>
+    <td>Closeness Centrality</td>
   </tr>
   <tr>
     <td>Minimum edge cover (set)</td>
-    <td></td>
+    <td>Betweeness Centrality </td>
+  </tr>
+  <tr>
+    <td>Maximum Matching Set</td>
+    <td>Harmonic Centrality</td>
+  </tr>
+  <tr>
+    <td>Maximum Independent Set</td>
+    <td>Transmission</td>
   </tr>
 </tbody>
 </table>
@@ -185,17 +193,17 @@ They are invariants that are neither numeric nor boolean, but can be used to stu
 <table>
 <thead>
   <tr>
-    <th colspan="2"><h4><a href="#where-the-matrix-m-can-be">Spectral *</a></h4></th>
+    <th colspan="2"><a href="https://divtable.com/converter/#where-the-matrix-m-can-be" target="_blank" rel="noopener noreferrer">Spectral *</a></th>
   </tr>
 </thead>
 <tbody>
   <tr>
-    <td>M-Matrix</td>
-    <td>M-Spectrum</td>
+    <td>M-Matrix<br>M= A, L, Q, N, D, S, LD, LQ</td>
+    <td>M-Matrix<br>M= A, L, Q, N, D, S, LD, LQ</td>
   </tr>
   <tr>
-    <td>M-Eigenvectors</td>
-    <td></td>
+    <td>M-Matrix<br>M= A, L, Q, N, D, S, LD, LQ</td>
+    <td>Mains M-eigenvalues<br>M= A, D, Q or S</td>
   </tr>
 </tbody>
 </table>
