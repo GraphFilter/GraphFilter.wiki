@@ -85,7 +85,7 @@ You don't need to know how the format works. You can use websites to create it f
 * [House of graphs](https://hog.grinvin.org/MetaDirectory.action)
 * [Database from Brendan D. McKay](http://users.cecs.anu.edu.au/~bdm/data/graphs.html)  
 <h4 align="center">
-<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/wizard_input_graphs.png" width="800">
+<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/wizard_input_graphs.gif" width="800">
 </h4>
 
 ## Review
