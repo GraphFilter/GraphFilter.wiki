@@ -61,60 +61,40 @@ They can be used in the writing of (in)equations or after filtering, to study th
 
 <table>
 <thead>
-<tr>
-    <th colspan="3"><h4>Spectral</h4></th>
+  <tr>
+    <th colspan="3">Spectral</th>
   </tr>
 </thead>
 <tbody>
   <tr>
-    <td> Largest A-eigenvalue  (λ₁)</td>
-    <td>Algebraic connectivity (ac)</td>
-    <td>Rank Adjacency matrix (rankA)</td>
-  </tr>
-  <tr>
-    <td> Largest L-eigenvalue (μ₁)</td>
+    <td>Largest A-eigenvalue (λ₁)</td>
+    <td>Largest D-eigenvalue (Θ₁)</td>
     <td>Estrada index (EE)</td>
-    <td>Rank Laplacian Matrix (rankL)</td>
   </tr>
   <tr>
-    <td> Largest Q-eigenvalue (q₁)</td>
-    <td>Nullity (η)</td>
-    <td>Rank Signless Laplacian (rankQ)</td>
+    <td>Largest L-eigenvalue (μ₁)</td>
+    <td>Largest DL-eigenvalue (λL₁)</td>
+    <td>Signless Laplacian Energy (Eq)</td>
   </tr>
   <tr>
-    <td> Largest N-eigenvalue (μⁿ₁)</td>
-    <td>Adjacency Energy (Ea)</td>
-    <td>Rank Distance Matrix (rankD)</td>
-  </tr>
-  <tr>
-    <td> Largest D-eigenvalue (Θ₁)   </td>
-    <td>Laplacian Energy (El)</td>
-    <td>Rank Normalized Laplacian Matrix (rankN)</td>
-  </tr>
-  <tr>
-    <td> Second largest A-eigenvalue (λ₂)   </td>
-    <td> Signless Laplacian Energy (Eq)</td>
-    <td>Determinant Adjacency (detA)</td>
-  </tr>
-  <tr>
-    <td> Second largest L-eigenvalue (μ₂)   </td>
+    <td>Largest Q-eigenvalue (q₁)</td>
+    <td>Largest DQ-eigenvalue (λQ₁)</td>
     <td>Distance Energy (Ed)</td>
-    <td>Determinant Laplacian matrix (detL)</td>
   </tr>
   <tr>
-    <td> Second largest Q-eigenvalue (q₂)   </td>
-    <td>Number main A-eigenvalues (mainA)</td>
-    <td>Determinant Signless Laplacian (detQ)</td>
+    <td>Largest N-eigenvalue (μⁿ₁)</td>
+    <td>Second Largest M-eigenvalue, <br>with index 2</td>
+    <td>Nullity (η)</td>
   </tr>
   <tr>
-    <td> Second largest N-eigenvalue (μⁿ₂)   </td>
-    <td>Number main D-eigenvalues (mainD)</td>
-    <td>Determinant Distance Matrix (detD)</td>
+    <td>Largest S-eigenvalue (λ*₁)</td>
+    <td>Number main M-eigenvalues,<br>M=A,D, Q or S</td>
+    <td>Determinant of Matrix (detM), <br>M=A,L,Q, S, D, DL, DQ or N </td>
   </tr>
   <tr>
-    <td> Second largest D-eigenvalue (Θ₂)   </td>
-    <td>Number main Q-eigenvalues (mainQ)</td>
-    <td>Determinant Normalized Laplacian (detN)</td>
+    <td>Rank matrix M (rankM),<br>M=A,L,Q,D or N</td>
+    <td>Algebraic connectivity (ac)</td>
+    <td>Matrix M Energy (EM),<br>M=A, L, Q, N, S, D, DL or DQ</td>
   </tr>
 </tbody>
 </table>
@@ -127,7 +107,7 @@ They can be used in the conditions or after filtering, to study the output graph
 <table>
 <thead>
   <tr>
-    <th colspan="3"><h4>Structural</h4></th>
+    <th colspan="4">Structural</th>
   </tr>
 </thead>
 <tbody>
@@ -135,29 +115,29 @@ They can be used in the conditions or after filtering, to study the output graph
     <td>Planar</td>
     <td>Regular</td>
     <td>Connected</td>
+    <td>Triangle-free</td>
   </tr>
   <tr>
     <td>Biconnected</td>
     <td>Tree</td>
     <td>Bipartite</td>
+    <td>Bull-free</td>
   </tr>
   <tr>
     <td>Self-complementary</td>
     <td>Eulerian</td>
-    <td>Cubic</td>
+    <td>Regular Transmission</td>
+    <td>Claw-free</td>
   </tr>
   <tr>
     <td>Chordal</td>
     <td>Has bridge</td>
-    <td>Triangle-free</td>
-  </tr>
-  <tr>
-    <td>Regular Transmission</td>
-    <td>Claw-free</td>
-    <td></td>
+    <td>Is threshold</td>
+    <td>Cubic</td>
   </tr>
 </tbody>
 </table>
+
 
 <table>
 <thead>
@@ -257,10 +237,13 @@ These are basic operations that are applied to a single graph and return another
 ------
 
 > ##### Where the matrix M can be:
-> - Adjacency
-> - Laplacian
-> - Signless Laplacian
-> - Normalized Laplacian 
-> - Distance
+> - A: Adjacency
+> - L: Laplacian
+> - Q: Signless Laplacian
+> - N: Normalized Laplacian 
+> - D: Distance
+> - DL: Distance Laplacian
+> - DQ: Distance Signless Laplacian
+> - S: Seidel
 
 <table>
