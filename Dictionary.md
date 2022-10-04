@@ -199,77 +199,30 @@ The radius r of a graph is the minimum eccentricity of any vertex. The eccentric
 * Filtering
 * Visualization
 
-## [Adjacency Matrix - A](https://en.wikipedia.org/wiki/Adjacency_matrix)
-> Implementation by Networkx Python library
+## Matrix - M
+> Implementation by Networkx Python library. The matrix implemented on software are:
 
+* [Adjacency Matrix - A](https://en.wikipedia.org/wiki/Adjacency_matrix):
 It's a square (0,1)-matrix whose elements indicate whether pairs of vertices are adjacent, with the value 1, or not, with the value 0.
-
-### Usage
-* Visualization
-
-## [Laplacian Matrix - L](https://en.wikipedia.org/wiki/Laplacian_matrix)
-> Implementation by Networkx Python library
-
+* [Laplacian - L](https://en.wikipedia.org/wiki/Laplacian_matrix):
 It's L=D-A, where D is the diagonal matrix of node degrees and A is the adjacency matrix of the graph.
-
-### Usage
-* Visualization
-
-## [Signless Laplacian Matrix - Q](https://en.wikipedia.org/wiki/Laplacian_matrix#Signless_Laplacian)
-> Implementation by Networkx Python library
-
+* [Signless Laplacian Matrix - Q](https://en.wikipedia.org/wiki/Laplacian_matrix#Signless_Laplacian):
 It's L=D+A, where D is the diagonal matrix of node degrees and A is the adjacency matrix of the graph.
-
-### Usage
-* Visualization
-
-## [Normalized Laplacian Matrix - N](https://en.wikipedia.org/wiki/Laplacian_matrix#Symmetric_normalized_Laplacian)
-> Implementation by Networkx Python library
-
+* [Normalized Laplacian Matrix - N](https://en.wikipedia.org/wiki/Laplacian_matrix#Symmetric_normalized_Laplacian):
 It's the matrix N=D<sup>½</sup>LD<sup>½</sup>, where L is the Laplacian matrix and D is the diagonal matrix of node degrees.
-
-### Usage
-* Visualization
-
-## [Incidence Matrix](https://mathworld.wolfram.com/IncidenceMatrix.html)
-> Implementation by Networkx Python library
-
+* [Incidence Matrix](https://mathworld.wolfram.com/IncidenceMatrix.html):
 It's a (0,1)-matrix which has a row for each vertex and column for each edge, and an entry (v,e)=1 iff vertex v is incident upon edge e.
-
-### Usage
-* Visualization
-
-## [Distance Matrix - D](https://en.wikipedia.org/wiki/Distance_matrix)
-> Implementation by Networkx Python library
-
+* [Distance Matrix - D](https://en.wikipedia.org/wiki/Distance_matrix):
 It's square matrix containing the distances, taken pairwise, between the vertices.
-
-### Usage
-* Visualization
-
-## [Seidel Matrix - S](https://en.wikipedia.org/wiki/Seidel_adjacency_matrix)
-> Implementation by own implementation
-
+* [Seidel Matrix - S](https://en.wikipedia.org/wiki/Seidel_adjacency_matrix):
 It's square matrix S=J-I-2A, where J is the matrix formed by 1, A is the adjacency matrix and I the identity matrix
-
-### Usage
-* Visualization
-
-## [Laplacian Distance Matrix - DL](https://doi.org/10.1016/j.laa.2013.02.030)
-> Implementation by own implementation
-
+* [Laplacian Distance Matrix - DL](https://doi.org/10.1016/j.laa.2013.02.030):
 It's square matrix DL=Diag(Tr)âˆ’D, where Diag(Tr) is the diagonal matrix of the vertex transmissions and D is the distance matrix.
-
-### Usage
-* Visualization
-
-## [Signless Laplacian Distance Matrix - DQ](https://doi.org/10.1016/j.laa.2013.02.030)
-> Implementation by own implementation
-
+* [Signless Laplacian Distance Matrix - DQ](https://doi.org/10.1016/j.laa.2013.02.030):
 It's square matrix DL=Diag(Tr)+D, where Diag(Tr) is the diagonal matrix of the vertex transmissions and D is the distance matrix.
 
 ### Usage
-* Visualization
+* Visualization and Filtering (Matrix, Spectrum, Main eigenvalues, Eigenvectores, Energy or Determinant)
 
 ## [Largest M-eigenvalue](https://en.wikipedia.org/wiki/Adjacency_matrix)
 > Implementation by Numpy Python library
@@ -480,6 +433,15 @@ It's a graph that has an Eulerian cycle. An Eulerian cycle (Eulerian circuit or 
 > Implementation by Grinpy Python library
 
 It's one in which all induced cycle in the graph should have exactly three vertices.
+
+### Usage
+* Filtering
+* Visualization
+
+## [Threshold](https://en.wikipedia.org/wiki/Chordal_graph)
+> Implementation by Networkx Python library
+
+Is a graph that can be constructed from a one-vertex graph by repeated applications of the following two operations: addition of a single isolated vertex or a single dominating vertex, to the graph.
 
 ### Usage
 * Filtering
