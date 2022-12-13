@@ -38,7 +38,7 @@ This will create an ```GraphFilter-x.x.x-macos``` file.
 After creating the spec file, run the following command:
 
 ```bash
-pyinstaller GraphFilter-x.x.x-macos
+pyinstaller GraphFilter-x.x.x-macos.spec
 ```
 # Distributing 
 
