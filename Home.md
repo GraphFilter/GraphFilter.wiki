@@ -1,5 +1,5 @@
 <h1 align="center">
-  <a href="http://sistemas.jf.ifsudestemg.edu.br/graphfilter/home"><img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/icons/hexagon.png" alt="Graph Filter" width="200"></a>
+  <a href="http://sistemas.jf.ifsudestemg.edu.br/graphfilter/home"><img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/icons/graph_filter_logo.png" alt="Graph Filter" width="200"></a>
   <br>
   Welcome to Graph Filter Wiki!
   <br>
