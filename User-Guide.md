@@ -165,7 +165,7 @@ When choosing export to `.xlsx` spreadsheet. A list of graphs (in graph6) will b
 If you have noticed any unexpected behavior (bug) or want to suggest an improvement to the Graph Filter, please post a new issue in the project. This way we can maintain a good organizational flow of the software development.
 
 To post a new issue is very simple.
-1. If you don't have a GitHub account yet, [register here](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home). It's very simple.
+1. If you don't have a GitHub account yet, [register here](https://github.com/signup?source=login). It's very simple.
 2. After logging in, [click here](https://github.com/GraphFilter/GraphFilter/issues/new/choose) and choose `Bug report` or `Suggestion for improvement`. So describe your request.
 3. When you finish writing, remember to click **Submit new issue** (image below).
 
