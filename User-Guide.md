@@ -169,5 +169,4 @@ To post a new issue is very simple.
 2. With login done, click [here](https://github.com/GraphFilter/GraphFilter/issues/new/choose), select `Bug report` or `Suggestion for improvement`. So describe your request.
 3. When you finish writing, remember to click **Submit new issue** (image below).
 
-![image](https://github.com/GraphFilter/GraphFilter/assets/41593241/f376b1b5-7818-428a-a680-91bc31eeb690)
-
+![image](https://github.com/GraphFilter/GraphFilter/assets/41593241/83e8da6e-d055-4b91-a526-762efb4e4ac9)
