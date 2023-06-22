@@ -22,7 +22,7 @@ To use the virtual environment, run:
 To build the project, PyInstaller will be required. You can use it directly from the virtual environment.
 
 ```bash
-pyinstaller --icon .\resources\icons\hexagon.ico --add-data ".\resources\data;resources\data" --add-data ".\resources\icons;resources\icons" --clean --noconfirm --collect-data pulp --onefile --noconsole --name GraphFilter-x.x.x-win app.py
+pyinstaller --icon .\resources\icons\hexagon.ico --add-data ".\resources\fonts;resources\fonts" --add-data ".\resources\gifs;resources\gifs" --add-data ".\resources\icons;resources\icons" --add-data ".\resources\images;resources\images" --add-data ".\resources\logos;resources\logos" --clean --noconfirm --collect-data pulp --onefile --noconsole --name GraphFilter-x.x.x-win app.py
 ```
 
 ## Create spec file
