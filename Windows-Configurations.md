@@ -31,7 +31,7 @@ pyinstaller --icon .\resources\icons\hexagon.ico --add-data ".\resources\fonts;r
 Alternatively, it is possible to create the spec file, which is just replace `pyinstaller` for `pyi-makespec`, removing the `--clean` and `--noconfirm` options. 
 
 ```bash
-pyi-makespec --icon .\resources\icons\hexagon.ico --add-data ".\resources\data;resources\data" --add-data ".\resources\icons;resources\icons" --collect-data pulp --onefile --noconsole --name GraphFilter-x.x.x-win app.py
+pyi-makespec --icon .\resources\icons\hexagon.ico --add-data ".\resources\fonts;resources\fonts" --add-data ".\resources\gifs;resources\gifs" --add-data ".\resources\icons;resources\icons" --add-data ".\resources\images;resources\images" --add-data ".\resources\logos;resources\logos" --collect-data pulp --onefile --noconsole --name GraphFilter-x.x.x-win app.py
 ```
 
 This will create an ```GraphFilter-x.x.x-win.spec``` file.
