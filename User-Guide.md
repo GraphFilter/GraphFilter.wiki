@@ -166,7 +166,7 @@ If you have noticed any unexpected behavior (bug) or want to suggest an improvem
 
 To post a new issue is very simple.
 1. If you don't have a GitHub login yet, you [need to register](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home), which is very fast.
-2. With login done, click [here](https://github.com/GraphFilter/GraphFilter/issues/new/choose), select `Bug report` or `Suggestion for improvement`. So describe your request.
+2. After logging in, [click here](https://github.com/GraphFilter/GraphFilter/issues/new/choose) and choose `Bug report` or `Suggestion for improvement`. So describe your request.
 3. When you finish writing, remember to click **Submit new issue** (image below).
 
 ![image](https://github.com/GraphFilter/GraphFilter/assets/41593241/83e8da6e-d055-4b91-a526-762efb4e4ac9)
