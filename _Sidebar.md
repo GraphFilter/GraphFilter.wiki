@@ -8,7 +8,7 @@
 * [User Guide](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide)
    * [Creating a New Project](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#creating-a-new-project)
    * [Project Window](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#project-window)
-   * [Problems and Suggestions?](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#project-window)
+   * [Problems and Suggestions?](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#problems-and-suggestions)
 * [Invariants and Operations](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations)
    * [Invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#invariants)
       * [Numeric Invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#numeric-invariants)
