@@ -160,3 +160,14 @@ You can also export all the graphs at once, by going to `File`>`Export all graph
 - pdf
 - xlsx
 When choosing export to `.xlsx` spreadsheet. A list of graphs (in graph6) will be exported along with selected invariants (numeric or boolems). Then the user can continue his analysis taking advantage of the features of the spreadsheet software.
+
+# Problems and Suggestions?
+If you have noticed any unexpected behavior (bug) or want to suggest an improvement to the Graph Filter, please post a new issue in the project. This way we can maintain a good organizational flow of the software development.
+
+To post a new issue is very simple.
+1. If you don't have a GitHub login yet, you [need to register](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home), which is very fast.
+2. With login done, click [here](https://github.com/GraphFilter/GraphFilter/issues/new) and describe your request.
+3. When you finish writing, remember to click **Submit new issue** (image below).
+
+![image](https://github.com/GraphFilter/GraphFilter/assets/41593241/f376b1b5-7818-428a-a680-91bc31eeb690)
+
