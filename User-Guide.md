@@ -8,20 +8,21 @@ Opening the program, you will see the Main Window, with two button options: `Ope
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/welcome_window.png" width="400">
 </h4>
 
-## Project information
-First, it will be asked the Project Name and the Project location where you want to save the project. 
-<h4 align="center">
-<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/wizard_project_info.png" width="800">
-</h4>
-
-
 ## Method
 The program disposes of two types of filtering: 
 
 - **Filter Graphs** will analyze each graph and discard from the result list those that do not satisfy the conditions
 - **Find Counterexample** will stop the search in the first graph that does not satisfy the conditions
+
+You can also create a ```Blank Project```
 <h4 align="center">
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/wizard_method.png" width="800">
+</h4>
+
+## Project information
+It will be asked the Project Name and the Project location where you want to save the project. 
+<h4 align="center">
+<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/wizard_project_info.png" width="800">
 </h4>
 
 ## Equations
