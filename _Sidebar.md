@@ -11,7 +11,6 @@
    * [Problems and Suggestions?](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#problems-and-suggestions)
 * [Features](https://github.com/GraphFilter/GraphFilter/wiki/Features)
    * [Graph Editing Features](https://github.com/GraphFilter/GraphFilter/wiki/Features#graph-editing-features)
-   * [Operations](https://github.com/GraphFilter/GraphFilter/wiki/Features#operations)
    * [New Graph](https://github.com/GraphFilter/GraphFilter/wiki/Features#new-graph)
 * [Invariants and Operations](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations)
    * [Invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#invariants)
