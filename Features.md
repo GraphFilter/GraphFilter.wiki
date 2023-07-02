@@ -38,3 +38,42 @@ The program disposes of four types of operations:
 * Clique Graph
 
 ### Universal Vertex
+In graph theory, a universal vertex, also known as a dominant vertex, is a vertex in a directed or undirected graph that is connected to all other vertices in the graph.
+Given a graph G = (V, E), where V is the set of vertices and E is the set of edges, a vertex v is considered a universal vertex if, for every vertex u in V, there exists an edge (v, u) or (u, v) in E.
+
+# New Graphs
+You can use this functionality to create predefined graphs to work with
+
+<table>
+<thead>
+  <tr>
+    <th colspan="3">Options</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td> Empty Graph </td>
+    <td> Graph from graph6 </td>
+    <td> Cycle Graph </td>
+  </tr>
+  <tr>
+    <td> Path Graph </td>
+    <td> Complete Graph </td>
+    <td> Star Graph </td>
+  </tr>
+  <tr>
+    <td> Turan Graph </td>
+    <td> Grid 2d Graph </td>
+    <td> Triangular Lattice Graph </td>
+  </tr>
+  <tr>
+    <td> Petersen Graph </td>
+    <td> Random Regular Graph </td>
+    <td> Random Cograph </td>
+  </tr>
+  <tr>
+    <td> Complete Bipartite Graph </td>
+    <td> Threshold Graph </td>
+  </tr>
+</tbody>
+</table>
