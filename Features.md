@@ -42,7 +42,7 @@ In graph theory, a universal vertex, also known as a dominant vertex, is a verte
 Given a graph G = (V, E), where V is the set of vertices and E is the set of edges, a vertex v is considered a universal vertex if, for every vertex u in V, there exists an edge (v, u) or (u, v) in E.
 
 # New Graphs
-You can use this functionality to create predefined graphs to work with
+You can use this functionality to create predefined graphs to work with.
 
 <table>
 <thead>
@@ -77,3 +77,5 @@ You can use this functionality to create predefined graphs to work with
   </tr>
 </tbody>
 </table>
+
+Clicking on the desired option will bring up a window where you can choose to create a new `.gml` file or insert the graph at the end of the current list (if the open file is a `.g6` or `.json` file), and you can also set the parameters, if necessary, for the chosen graph
