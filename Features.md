@@ -38,6 +38,8 @@ The program disposes of four types of operations:
 * Clique Graph
 
 # Universal Vertex
+Clicking on the button will add a universal vertex to the current graph
+
 In graph theory, a universal vertex, also known as a dominant vertex, is a vertex in a directed or undirected graph that is connected to all other vertices in the graph.
 Given a graph G = (V, E), where V is the set of vertices and E is the set of edges, a vertex v is considered a universal vertex if, for every vertex u in V, there exists an edge (v, u) or (u, v) in E.
 
