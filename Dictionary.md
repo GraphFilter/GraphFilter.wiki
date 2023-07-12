@@ -616,3 +616,71 @@ A graph that consists of a central node connected to all other nodes in the grap
 
 ### Conditions
 * Number of nodes greater than 0 and less than or equal to 60
+
+## [Turan Graph](https://en.wikipedia.org/wiki/Turán_graph)
+> Implementation by NetworkX Python Library
+
+A graph that has the maximum possible number of edges among all graphs with the same number of vertices and avoiding a given complete graph as a subgraph.
+
+### Conditions
+* Number of nodes greater than 0 and less than or equal to 60
+* Number of subsets greater than 0 and less than or equal to number of nodes
+
+## [Grid 2d Graph](https://en.wikipedia.org/wiki/Lattice_graph)
+> Implementation by NetworkX Python Library
+
+A graph structure that represents a grid-like arrangement of nodes. It consists of a set of nodes arranged in rows and columns, where each node is connected to its adjacent nodes horizontally and vertically.
+
+### Conditions
+* Number of rows multiplied by number of columns greater than 0 and less than or equal to 60
+
+## [Triangular Lattice Graph](https://networkx.org/documentation/stable/reference/generated/networkx.generators.lattice.triangular_lattice_graph.html)
+> Implementation by NetworkX Python Library
+
+A graph where nodes are arranged in a triangular pattern. It consists of equilateral triangles where each node is connected to its three neighboring nodes.
+
+### Conditions
+* Number of rows multiplied by number of columns greater than 0 and less than or equal to 60
+
+## [Petersen Graph](https://en.wikipedia.org/wiki/Petersen_graph)
+> Implementation by NetworkX Python Library
+
+A non-planar graph with 10 vertices and 15 edges. It features a central pentagon and five additional edges connecting each pentagon vertex to an external vertex.
+
+### Conditions
+* None
+
+## [Random Regular Graph](https://en.wikipedia.org/wiki/Regular_graph)
+> Implementation by NetworkX Python Library
+
+A graph where every vertex has an equal number of neighboring vertices, known as its degree.
+
+### Conditions
+* Degree of nodes greater than 0 and less than the number of nodes
+* Degree of nodes multiplied by number of vertices must be even
+
+## [Random Cograph](https://en.wikipedia.org/wiki/Cograph)
+> Implementation by NetworkX Python Library
+
+A graph constructed by recursively combining smaller graphs through disjoint union and complementation operations.
+
+### Conditions
+* K number greater than 0 and less than 6
+> The graph created will have a number of nodes equal to 2^k
+
+## [Complete Bipartite Graph](https://en.wikipedia.org/wiki/Complete_bipartite_graph)
+> Implementation by NetworkX Python Library
+
+A graph consisting of two disjoint sets of vertices, where every vertex in one set is connected to every vertex in the other set.
+
+### Conditions
+* The sum between the number of nodes of the two sets greater than 0 and less than or equal to 60
+
+## [Threshold Graph](https://en.wikipedia.org/wiki/Threshold_graph)
+> Implementation by NetworkX Python Library
+
+A graph where its vertices are defined by a binary sequence.
+  1. If the bit value is one, a [universal vertex](https://github.com/GraphFilter/GraphFilter/wiki/Features#universal-vertex) is added
+  1. If the value of the bit is zero, an isolated vertex is added
+### Conditions
+* A binary sequence of size greater than 0 and less than or equal to 60
