@@ -113,7 +113,7 @@ At the Project Window, you can see the result of your filtering.
 </h4>
 
 ## Tool bar 
-On the tool bar in the top of the window, there is a combo-box with a list of the resulting graphs and their respective graph6 code. There is also two arrows to help you change from a graph to another. You can access `Help`>`Dictionary` to see all invariants implemented with a brief definition for them. This [Dictionary](https://github.com/GraphFilter/GraphFilter/wiki/Dictionary) can also be seen on the wiki page.
+On the tool bar in the top of the window, there is a combo-box with a list of the resulting graphs and their respective graph6 code, with two arrows to help you change from a graph to another. There are also some buttons, each containing its own functionality. You can acess all features [here](https://github.com/GraphFilter/GraphFilter/wiki/Features).
 
 ## Docks
 The project window is divided in four docks:
@@ -146,6 +146,7 @@ Clicking with the right mouse button, you will see a few options:
 
 ### Invariants
 This dock exhibits a check list where you can choose [invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#invariants), with the help of a search bar, to be calculated upon the current selected graph at the combo-box in the [tool bar](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#tool-bar). For a more efficient search, you can use the search bar.
+You can access `Help`>`Dictionary` to see all invariants implemented with a brief definition for them. This [Dictionary](https://github.com/GraphFilter/GraphFilter/wiki/Dictionary) can also be seen on the wiki page.
 
 ### Info
 Displays a table with the results of the checked invariants at [Invariants dock](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#invariants). It can be resized to better visualization of the big results.
