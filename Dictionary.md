@@ -680,7 +680,7 @@ A graph consisting of two disjoint sets of vertices, where every vertex in one s
 > Implementation by NetworkX Python Library
 
 A graph where its vertices are defined by a binary sequence.
-  1. If the bit value is one, a [universal vertex](https://github.com/GraphFilter/GraphFilter/wiki/Features#universal-vertex) is added
+  1. If the bit value is one, an [universal vertex](https://github.com/GraphFilter/GraphFilter/wiki/Features#universal-vertex) is added
   1. If the value of the bit is zero, an isolated vertex is added
 ### Conditions
 * A binary sequence of size greater than 0 and less than or equal to 60
