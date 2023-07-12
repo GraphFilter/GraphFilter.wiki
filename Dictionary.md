@@ -1,4 +1,6 @@
-This page aims to help newcomers to understand the invariants present in Graph Filter.
+This page aims to help newcomers to understand the invariants and graphs options present in Graph Filter.
+
+# Invariants
 
 ## [Chromatic Number](https://mathworld.wolfram.com/ChromaticNumber.html)
 > Implementation by Networkx Python library
@@ -565,4 +567,52 @@ For each vertex computes the sum of the inverses of the distances from this vert
 ### Usage
 * Visualization
 
+# Graphs
 
+## [Empty Graph](https://en.wikipedia.org/wiki/Null_graph)
+> Implementation by NetworkX Python Library
+
+An order-zero graph, which has no vertices
+
+### Conditions
+* None
+
+## [Graph from graph6](http://users.cecs.anu.edu.au/~bdm/data/formats.txt)
+> Implementation by NetworkX Python Library
+
+A graph from an ASCII sequence of characters 
+
+### Conditions
+* A valid sequence of characters
+
+## [Cycle Graph](https://en.wikipedia.org/wiki/Cycle_graph)
+> Implementation by NetworkX Python Library
+
+A graph consisting of a single closed loop, where each node is connected to exactly two other nodes in a circular fashion.
+
+### Conditions
+* Number of nodes greater than 0 and less than or equal to 60
+
+## [Path Graph](https://en.wikipedia.org/wiki/Path_graph)
+> Implementation by NetworkX Python Library
+
+A graph that consists of a linear sequence of nodes, where each node is connected to its adjacent nodes in the sequence.
+
+### Conditions
+* Number of nodes greater than 0 and less than or equal to 60
+
+## [Complete Graph](https://en.wikipedia.org/wiki/Complete_graph)
+> Implementation by NetworkX Python Library
+
+A graph where each pair of distinct nodes is connected by a unique edge, resulting in every node being directly connected to every other node in the graph.
+
+### Conditions
+* Number of nodes greater than 0 and less than or equal to 60
+
+## [Star Graph](https://en.wikipedia.org/wiki/Star_(graph_theory))
+> Implementation by NetworkX Python Library
+
+A graph that consists of a central node connected to all other nodes in the graph, while the other nodes are not directly connected to each other.
+
+### Conditions
+* Number of nodes greater than 0 and less than or equal to 60
