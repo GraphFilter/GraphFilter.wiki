@@ -21,7 +21,7 @@ source ./venv/bin/activate
 # Building
 To build the project, PyInstaller will be required. You can use it directly from the virtual environment.
 ```bash
-pyinstaller --icon ./resources/icons/hexagon.icns --add-data "./resources/icons:resources/icons" --clean --noconfirm --collect-data pulp --onefile --noconsole --name GraphFilter-x.x.x-macos app.py
+pyinstaller --icon ./resources/icons/hexagon.icns --add-data "./resources/icons:resources/icons" --add-data "./resources/fonts:resources/fonts" --add-data "./resources/gifs:resources/gifs" --add-data "./resources/images:resources/images" --add-data "./resources/logos:resources/logos" --add-data "./resources/stylesheet:resources/stylesheet" --clean --noconfirm --collect-data pulp --onefile --noconsole --name GraphFilter-x.x.x-macos app.py
 ```
 ## Create spec file
 > Create a spec file it's useful because it's easier to change some configuration in the file instead of the command line, since it has too many options.
@@ -29,7 +29,7 @@ pyinstaller --icon ./resources/icons/hexagon.icns --add-data "./resources/icons:
 Alternatively, it is possible to create the spec file, which is just replace `pyinstaller` for `pyi-makespec`, removing the `--clean` and `--noconfirm` options. 
 
 ```bash
-pyi-makespec --icon ./resources/icons/hexagon.icns --add-data "./resources/data:resources/data" --add-data "./resources/icons:resources/icons" --collect-data pulp --onefile --noconsole --name GraphFilter-x.x.x-macos app.py
+pyi-makespec --icon ./resources/icons/hexagon.icns --add-data "./resources/icons:resources/icons" --add-data "./resources/fonts:resources/fonts" --add-data "./resources/gifs:resources/gifs" --add-data "./resources/images:resources/images" --add-data "./resources/logos:resources/logos" --add-data "./resources/stylesheet:resources/stylesheet" --collect-data pulp --onefile --noconsole --name GraphFilter-x.x.x-macos app.py
 ```
 
 This will create an ```GraphFilter-x.x.x-macos``` file.
@@ -47,6 +47,6 @@ Inside `dist` will be an executable file that runs the program.
 
 # Executing
 
-To run the program you just need to double click the executable file.
+After downloading the file `GraphFilter-x.x.x-macos.zip`, double-click on the file to extract. A program called `GraphFilter-x.x.x-macos` will be created. Double-click the program to run it or drag it to your applications folder for easy access.
 
 > It might be necessary to allow foreign applications to execute in your MacOS. If you don't know how to do so, follow [these steps](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac).
