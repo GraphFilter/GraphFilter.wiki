@@ -148,6 +148,14 @@ Clicking with the right mouse button, you will see a few options:
 This dock exhibits a check list where you can choose [invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#invariants), with the help of a search bar, to be calculated upon the current selected graph at the combo-box in the [tool bar](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#tool-bar). For a more efficient search, you can use the search bar.
 You can access `Help`>`Dictionary` to see all invariants implemented with a brief definition for them. This [Dictionary](https://github.com/GraphFilter/GraphFilter/wiki/Dictionary) can also be seen on the wiki page.
 
+### Tree File
+On the left-hand side of the project window is the file tree.
+> The tree is currently capable of deleting, opening and exporting
+- Delete: To delete, right-click on the desired file, a window will open with some options, select the delete option and a confirmation window will open. The software currently allows you to delete files and folders that are empty.
+ - Open: To open, you can double-click on the file containing the graphs or right-click and select the open option. 
+- Export: To export, right-click and move the mouse to export the graphs in the file. You can see more [here](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#export-options)
+> On exports, all the graphs contained in the file will be exported
+
 ### Info
 Displays a table with the results of the checked invariants at [Invariants dock](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#invariants). It can be resized to better visualization of the big results.
 
@@ -160,11 +168,11 @@ You can export the current graph by click with the right mouse button in the [Vi
 - csv
 
 ### All graphs
-You can also export all the graphs at once, by going to `File`>`Export all graphs to` and choose the format you want, that can be:
-- png
-- tikz
-- graph6
-- pdf
+You can also export all the graphs at once, by going to the File Tree Dock and right-click on the file you wanna export and will apear a menu with the options of export, that can be:
+- Image (.pdf or .pdf) 
+> Be caution it is recommended to be careful not to export files containing huge amounts of graphs, which could overload the save location with images and fill up the computer's memory.
+- LaTex (.tex)
+- graph6 (.g6)
 - xlsx
 When choosing export to `.xlsx` spreadsheet. A list of graphs (in graph6) will be exported along with selected invariants (numeric or boolems). Then the user can continue his analysis taking advantage of the features of the spreadsheet software.
 
