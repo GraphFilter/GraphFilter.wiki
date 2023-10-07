@@ -2,7 +2,7 @@ This page aims to help newcomers to understand the invariants and graphs options
 
 # Invariants
 
-## [Chromatic Number](https://mathworld.wolfram.com/ChromaticNumber.html)
+## [Chromatic Number _(estimated)_](https://mathworld.wolfram.com/ChromaticNumber.html)
 > Implementation by Networkx Python library
 
 It's the smallest number of colors needed to color the vertices of G so that no two adjacent vertices share the same color.
@@ -11,7 +11,7 @@ It's the smallest number of colors needed to color the vertices of G so that no 
 * Visualization
 
 
-## [Chromatic Index (edge)](https://en.wikipedia.org/wiki/Edge_coloring)
+## [Chromatic Index _(estimated)_](https://en.wikipedia.org/wiki/Edge_coloring)
 > Implementation by Networkx Python library
 
 It's the smallest number of colors needed to color the edges of G so that no two adjacent edges share the same color.
