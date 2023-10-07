@@ -201,7 +201,7 @@ The radius r of a graph is the minimum eccentricity of any vertex. The eccentric
 * Filtering
 * Visualization
 
-## Matrix - M
+## Matrix M
 > Implementation by Networkx Python library. The matrix implemented on software are:
 
 * [Adjacency Matrix - A](https://en.wikipedia.org/wiki/Adjacency_matrix):
@@ -222,6 +222,8 @@ It's square matrix S=J-I-2A, where J is the matrix formed by 1, A is the adjacen
 It's square matrix DL=Diag(Tr)âˆ’D, where Diag(Tr) is the diagonal matrix of the vertex transmissions and D is the distance matrix.
 * [Signless Laplacian Distance Matrix - DQ](https://doi.org/10.1016/j.laa.2013.02.030):
 It's square matrix DL=Diag(Tr)+D, where Diag(Tr) is the diagonal matrix of the vertex transmissions and D is the distance matrix.
+* [Eccentricity matrix - E](https://www.sciencedirect.com/science/article/pii/S0166218X18303342):
+It's square matrix constructed from the distance matrix, retaining the largest distances in each row and each column, while other elements of the distance matrix are set to zero.
 
 ### Usage
 * Visualization and Filtering (Matrix, Spectrum, Main eigenvalues, Eigenvectores, Energy or Determinant)
