@@ -47,14 +47,9 @@ They can be used in the writing of (in)equations or after filtering, to study th
     <td>   Number of Spanning trees (ʈ)   </td>
   </tr>
   <tr>
-    <td>   Connected   domination number (Ɣc)   </td>
+    <td>   Girth (ɡ)   </td>
     <td>   Diameter (diam)   </td>
     <td>   Density (Ɗ)   </td>
-  </tr>
-  <tr>
-    <td>   Girth (ɡ)</td>
-    <td></td>
-    <td></td>
   </tr>
 </tbody>
 </table>
