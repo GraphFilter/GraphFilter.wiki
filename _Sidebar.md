@@ -22,7 +22,7 @@
 * [Dictionary](https://github.com/GraphFilter/GraphFilter/wiki/Dictionary)
    * [Invariants](https://github.com/GraphFilter/GraphFilter/wiki/Dictionary#invariants)
    * [Graphs](https://github.com/GraphFilter/GraphFilter/wiki/Dictionary#graphs)
-* [General Configurations](https://github.com/GraphFilter/GraphFilter/wiki/General-Configurations)
+* [Run Project from source](https://github.com/GraphFilter/GraphFilter/wiki/Run-project-from-source)
    * [Setup](https://github.com/GraphFilter/GraphFilter/wiki/General-Configurations#setup)
    * [Cloning](https://github.com/GraphFilter/GraphFilter/wiki/General-Configurations#cloning)
    * [Downloading](https://github.com/GraphFilter/GraphFilter/wiki/General-Configurations#downloading)
