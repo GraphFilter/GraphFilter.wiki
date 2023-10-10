@@ -65,9 +65,9 @@ EE(G)+diam(comp(ℓ(G)) > ln(λ₂(G))
 ```
 > Maximum graph degree greater than 5 *AND* radius of graph clique coincides with graph diameter *AND* the graph has at least 10 edges.
 
-<h4 align="center">
-<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/wizard_equations.gif" width="800">
-</h4>
+<p align="center">
+  <image src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/wizard_equations.gif" width="800">
+</p>
 
 ## Conditions
 
@@ -84,16 +84,16 @@ These are also divided into [structural](https://github.com/GraphFilter/GraphFil
 ## Graph Files
 The program filter graphs in the [Graph6](https://users.cecs.anu.edu.au/~bdm/data/formats.txt) format, that stores undirected graphs in a compact manner, using only printable ASCII characters. Files in this format have text type and contain one line per graph. 
 
-The program reads these graphs from a `.txt` or `.g6` file formats.
-You can choose as many files as you want.
+The program is capable of opening graphs contained in `.txt`, `.g6`, `.gml` (capable of storing just one graph, but with more detail such as the positions of vertices) and `.json` (read-only, but currently being deprecated) files. 
+Pode escolher o número de ficheiros que quiser para a filtragem e apenas um para caso queira abrir.
 
 ### Sources
 You don't need to know how the format works. You can use websites to create it for you or let you download already-made lists of graphs. For example:
 * [House of graphs](https://hog.grinvin.org/MetaDirectory.action)
 * [Database from Brendan D. McKay](http://users.cecs.anu.edu.au/~bdm/data/graphs.html)  
-<h4 align="center">
-<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/wizard_input_graphs.gif" width="800">
-</h4>
+<p align="center">
+  <image src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/wizard_input_graphs.gif" width="800">
+</p>
 
 ## Review
 
@@ -108,12 +108,15 @@ Clicking in the Start button, a Loading Screen appears, showing you the progress
 
 # Project Window
 At the Project Window, you can see the result of your filtering. 
-<h4 align="center">
-<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/project_window.gif" width="1280">
-</h4>
+<p align="center">
+  <image src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/project_visualize.gif" width="1280">
+</p>
 
 ## Tool bar 
-On the tool bar in the top of the window, there is a combo-box with a list of the resulting graphs and their respective graph6 code, with two arrows to help you change from a graph to another. There are also some buttons, each containing its own functionality. You can acess all features [here](https://github.com/GraphFilter/GraphFilter/wiki/Features).
+On the tool bar in the top of the window, there is a combo-box with a list of the resulting graphs and their respective graph6 code, with two arrows to help you change from a graph to another. There are also some buttons, each containing its own functionality. You can acess all features [here](https://github.com/GraphFilter/GraphFilter/wiki/Features).<p align="center">
+  <image src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/project_toolbar.gif" width="800">
+</p>
+
 
 ## Docks
 The project window is divided in four docks:
@@ -156,20 +159,23 @@ On the left-hand side of the project window is the file tree.
  - Open: To open, you can double-click on the file containing the graphs or right-click and select the open option. 
 - Export: To export, right-click and move the mouse to export the graphs in the file. You can see more [here](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#export-options)
 > On exports, all the graphs contained in the file will be exported
-<h4 align="center">
-<image src="/resources/gifs/project_tree.gif" width="800">
-</h4>
+<p align="center">
+  <image src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/project_tree.gif" width="800">
+</p>
 
 ### Info
 Displays a table with the results of the checked invariants at [Invariants dock](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#invariants). It can be resized to better visualization of the big results.
 
 ## Export options
 ### Current graph
-You can export the current graph by click with the right mouse button in the [Visualize dock](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#visualize), go to `Export...` option and choose the format you want, that can be:
-- image file (png, tif, jpg...)
-- svg
-- matplotlib window
-- csv
+You can export the current graph by clicking on the square icon with an arrow in the right-hand corner of the [toolbar](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#tool-bar) next to the trash can, thus displaying the following export options:
+
+- Graph (.gml)
+- Graph6 (.g6)
+- Graph6 (.txt)
+- Image (.pdf)
+- Image (.png)
+- Latex Tikz (.latex)
 
 ### All graphs
 You can also export all the graphs at once, by going to the File Tree Dock and right-click on the file you wanna export and will apear a menu with the options of export, that can be:
