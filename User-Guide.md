@@ -120,6 +120,7 @@ The project window is divided in four docks:
 - [Visualize](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#visualize)
 - [Invariants](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#invariants)
 - [Info](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#info)
+- [File tree](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide/_edit#tree-file)
 
 
 The docks are floatable, which means that they can be replaced in another part or the window, or even removed from the project, appearing in a separate window. To do that, drag and drop the desired dock to the new place you want it to be.
@@ -155,6 +156,9 @@ On the left-hand side of the project window is the file tree.
  - Open: To open, you can double-click on the file containing the graphs or right-click and select the open option. 
 - Export: To export, right-click and move the mouse to export the graphs in the file. You can see more [here](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#export-options)
 > On exports, all the graphs contained in the file will be exported
+<h4 align='center'>
+<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/project_tree.gif" width="1280">
+</h4>
 
 ### Info
 Displays a table with the results of the checked invariants at [Invariants dock](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#invariants). It can be resized to better visualization of the big results.
