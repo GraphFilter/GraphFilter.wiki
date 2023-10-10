@@ -45,6 +45,9 @@ Clicking on the button will add a universal vertex to the current graph
 
 In graph theory, a universal vertex, also known as a dominant vertex, is a vertex in a directed or undirected graph that is connected to all other vertices in the graph.
 Given a graph G = (V, E), where V is the set of vertices and E is the set of edges, a vertex v is considered a universal vertex if, for every vertex u in V, there exists an edge (v, u) or (u, v) in E.
+<p align="center">
+  <image src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/project_universal_vertex.gif" width="800">
+</p>
 
 # New Graph
 You can use this functionality to create predefined graphs to work with.
@@ -84,3 +87,6 @@ You can use this functionality to create predefined graphs to work with.
 </table>
 
 Clicking on the desired option will bring up a window where you can choose to create a new `.gml` file or insert the graph at the end of the current list (if the open file is a `.g6` or `.json` file), and you can also set the parameters, if necessary, for the chosen graph
+<p align="center">
+  <image src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/project_new_graph.gif" width="800">
+</p>
