@@ -1,6 +1,6 @@
 # Setup
 
-To run and edit the project, be sure to have installed in your computer the following software:
+To run and edit the project **from the source**, be sure to have installed in your computer the following software:
 
 - [Python](https://www.python.org/downloads/)
 - [Pip](https://pip.pypa.io/en/stable/installing/)
