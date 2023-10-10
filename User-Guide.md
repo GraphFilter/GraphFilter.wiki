@@ -156,8 +156,8 @@ On the left-hand side of the project window is the file tree.
  - Open: To open, you can double-click on the file containing the graphs or right-click and select the open option. 
 - Export: To export, right-click and move the mouse to export the graphs in the file. You can see more [here](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#export-options)
 > On exports, all the graphs contained in the file will be exported
-<h4 align='center'>
-<img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/project_tree.gif" width="1280">
+<h4 align="center">
+<image src="/resources/gifs/project_tree.gif" width="800">
 </h4>
 
 ### Info
