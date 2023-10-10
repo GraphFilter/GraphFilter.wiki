@@ -36,6 +36,9 @@ The program disposes of four types of operations:
 * Inverse Line Graph
 * Complement
 * Clique Graph
+<p align="center">
+  <image src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/gifs/project_operations.gif" width="800">
+</p>
 
 # Universal Vertex
 Clicking on the button will add a universal vertex to the current graph
