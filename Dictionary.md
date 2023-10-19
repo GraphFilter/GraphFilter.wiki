@@ -219,7 +219,7 @@ It's square matrix containing the distances, taken pairwise, between the vertice
 * [Seidel Matrix - S](https://en.wikipedia.org/wiki/Seidel_adjacency_matrix):
 It's square matrix S=J-I-2A, where J is the matrix formed by 1, A is the adjacency matrix and I the identity matrix
 * [Laplacian Distance Matrix - DL](https://doi.org/10.1016/j.laa.2013.02.030):
-It's square matrix DL=Diag(Tr)âˆ’D, where Diag(Tr) is the diagonal matrix of the vertex transmissions and D is the distance matrix.
+It's square matrix DL=Diag(Tr)-D, where Diag(Tr) is the diagonal matrix of the vertex transmissions and D is the distance matrix.
 * [Signless Laplacian Distance Matrix - DQ](https://doi.org/10.1016/j.laa.2013.02.030):
 It's square matrix DL=Diag(Tr)+D, where Diag(Tr) is the diagonal matrix of the vertex transmissions and D is the distance matrix.
 * [Eccentricity matrix - E](https://www.sciencedirect.com/science/article/pii/S0166218X18303342):
