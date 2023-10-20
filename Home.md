@@ -4,7 +4,7 @@
   Welcome to Graph Filter Wiki!
   <br>
 </h1>
-Graph Filter is a program with tools that help the study of Graph Theory and Graph's Spectral Theory. The software has the purpose of filtering a list of graphs through conditions customized by the user, without requiring programming knowledge. After the process, the filtered graphs are returned and the user can analyze them according to his cientific research. This user will have access to plot of the graphs and the calculation of several invariants, at the user's choice.
+Graph Filter is a program with tools that help the study of Graph Theory and Graph's Spectral Theory. The software has the purpose of filtering a list of graphs through conditions customized by the user, without requiring any programming knowledge. After the process, the filtered graphs are returned and the user can analyze them according to his scientific research. This user will have access to plot of the graphs and the calculation of several invariants, at the user's choice.
 
 ## Development
 This project is an upgrade of another project that was primarily made in C# Programming Language, [GraphFilter v1.0](https://github.com/GraphFilter/GraphFilter-Deprecated). The first version of the implemented project worked as expected, and the continuation of the project only aimed to upgrade what was already done. At a first sight what the project needed was:
