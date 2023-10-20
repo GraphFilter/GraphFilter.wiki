@@ -8,7 +8,6 @@
 * [User Guide](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide)
    * [Creating a New Project](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#creating-a-new-project)
    * [Project Window](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#project-window)
-   * [Tree File](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#tree-file)
    * [Problems and Suggestions?](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#problems-and-suggestions)
 * [Features](https://github.com/GraphFilter/GraphFilter/wiki/Features)
    * [Graph Editing Features](https://github.com/GraphFilter/GraphFilter/wiki/Features#graph-editing-features)
