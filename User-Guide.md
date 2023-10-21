@@ -144,7 +144,7 @@ After moving the docks around. if you want to restore the default layout, go to 
 ### Visualize
 In here you see see an interactive plot of the selected graph.
 You can change the plotted graph by changing it in the combo box in the [toolbar](#tool-bar) or you can change the selected graph file by clicking on another one in the [tree file](#tree-file).
-The graph plotted on the screen can be manipulated with actions such as adding and/or deleating a new vertex and/or connecting two vertices with an edge, as can be seen in the [graph editing features](https://github.com/GraphFilter/GraphFilter/wiki/Features#graph-editing-features).
+The graph plotted on the screen can be manipulated with actions such as adding and/or deleting a new node and/or connecting two nodes with an edge, as can be seen in the [graph editing features](https://github.com/GraphFilter/GraphFilter/wiki/Features#graph-editing-features).
 
 ### Invariants
 This dock exhibits a check list where you can choose [invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#invariants), with the help of a search bar, to be calculated upon the current selected graph at the combo-box in the [tool bar](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#tool-bar). For a more efficient search, you can use the search bar.
