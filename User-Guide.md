@@ -19,7 +19,7 @@ To create a New Project in Graph Filter, it's necessary that you complete the st
 The program disposes of two types of filtering: 
 
 - **Filter Graphs** will analyze each graph and discard from the result list those that do not satisfy the conditions
-- **Find Counterexample** will stop the search in the first graph that does not satisfy the conditions
+- **Find an example** will stop the search in the first graph that does satisfy the conditions
 
 You can also create a ```Blank Project```. In this case you will be taken to just one more page, the [project information](#project-information), where you will select the name for the file (project) and the save location. You will then be taken to the [project window](#project-window) with your blank project open.
 <h4 align="center">
