@@ -106,6 +106,11 @@ The last step of the wizard is a review page where you can confirm the configura
 
 Clicking in the Start button, a Loading Screen appears, showing you the progress of the filtering. When the load finishes, you can see the [Project Window](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#project-window).
 
+## Information on the creation of the project
+Now you've reached the end of creating a new project, a few observations.
+At the end of filtering or finding an example, two files have been created in the selected folder 'name_graphs.g6' responsible for storing the graphs resulting from the project and 'name_report.pdf' responsible for generating feedback with information about the creation of the project such as the success rate.
+The resulting graphs are present in the combo box of the [toolbar](#tool-bar), if you have selected `Find an example` there will only be one graph, as the purpose is to find a graph in the list that fits the equation and/or the conditions, or if you have selected `Filter graphs` there will be a list of graphs that fit.
+
 -----------
 
 # Project Window
@@ -137,18 +142,9 @@ After closing it, if you want to enable them again, go to `View` and choose the 
 After moving the docks around. if you want to restore the default layout, go to `Window`>`Restore Default Layout`
 
 ### Visualize
-In here you see see an interactive plot of the selected graph.  
-You can drag and drop vertices around the canvas, pressing and hold the left mouse button.  
-With the mouse scroll wheel, you can zoom in or out the image of the graph.  
-  
-Clicking with the right mouse button, you will see a few options:
-- View all: will zoom in and centralize the current graph 
-- X Axis: you can manually move the graph in the X axis
-- Y Axis: you can manually move the graph in the Y axis
-- Mouse Mode:
-   - 3 button (default): you can interact with the graph using 3 mouse buttons (left button, right button and scroll wheel)
-   - 1 button: you interact with the button only with the left mouse button
-- [Export](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#curent-graph): opens a window with export options of the current graph
+In here you see see an interactive plot of the selected graph.
+You can change the plotted graph by changing it in the combo box in the [toolbar](#tool-bar) or you can change the selected graph file by clicking on another one in the [tree file](#tree-file).
+The graph plotted on the screen can be manipulated with actions such as adding a new vertex and/or connecting two vertices with an edge, as can be seen in the [graph editing features](https://github.com/GraphFilter/GraphFilter/wiki/Features#graph-editing-features).
 
 ### Invariants
 This dock exhibits a check list where you can choose [invariants](https://github.com/GraphFilter/GraphFilter/wiki/Invariants-and-Operations#invariants), with the help of a search bar, to be calculated upon the current selected graph at the combo-box in the [tool bar](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#tool-bar). For a more efficient search, you can use the search bar.
