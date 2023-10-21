@@ -7,7 +7,7 @@
    * [Development](https://github.com/GraphFilter/GraphFilter/wiki#development)
 * [User Guide](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide)
    * [Welcome Window](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#welcome-window)
-   * [Creating a New Project](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#creating-a-new-project)
+   * [Creating a New Filtering Project](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#creating-a-new-filtering-project)
    * [Project Window](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#project-window)
    * [Problems and Suggestions?](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#problems-and-suggestions)
 * [Features](https://github.com/GraphFilter/GraphFilter/wiki/Features)
