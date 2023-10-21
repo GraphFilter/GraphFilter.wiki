@@ -7,7 +7,7 @@ Opening the program, you will see the Main Window(Welcome Window), with two butt
 
    Then, it will open the [Project Window](#project-window).
 
-- The `New Project` option will open the Wizard, where you will give the informations for the filter. Where you will follow the step-by-step instructions in [creating a new project](#creating-a-new-project)
+- The `New Project` option will open the Wizard, where you will give the informations for the filter. Where you will follow the step-by-step instructions in [creating a new filtering project](#creating-a-new-filtering-project)
 <h4 align="center">
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/welcome_window.png" width="400">
 </h4>
