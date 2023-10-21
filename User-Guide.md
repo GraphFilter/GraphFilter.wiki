@@ -12,7 +12,7 @@ Opening the program, you will see the Main Window(Welcome Window), with two butt
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/welcome_window.png" width="400">
 </h4>
 
-# Creating a New Project
+# Creating a New Filtering Project
 To create a New Project in Graph Filter, it's necessary that you complete the steps of the Wizard. Here, we will try to give you an overview of the program, explaining each page of the Wizard step-by-step, how it works and how to fill it.
 
 ## Method
@@ -21,7 +21,7 @@ The program disposes of two types of filtering:
 - **Filter Graphs** will analyze each graph and discard from the result list those that do not satisfy the conditions
 - **Find Counterexample** will stop the search in the first graph that does not satisfy the conditions
 
-You can also create a ```Blank Project```
+You can also create a ```Blank Project```. In this case you will be taken to just one more page, the [project information](#project-information), where you will select the name for the file (project) and the save location. You will then be taken to the [project window](#project-window) with your blank project open.
 <h4 align="center">
 <img src="https://github.com/GraphFilter/GraphFilter/blob/main/resources/images/wizard_method.png" width="800">
 </h4>
