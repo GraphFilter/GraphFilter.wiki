@@ -183,7 +183,7 @@ You can also export all the graphs at once, by going to the File Tree Dock and r
 - LaTex (.tex)
 - graph6 (.g6)
 - xlsx
-When choosing export to `.xlsx` spreadsheet. A list of graphs (in graph6) will be exported along with selected invariants (numeric or boolems). Then the user can continue his analysis taking advantage of the features of the spreadsheet software.
+When choosing export to `.xlsx` spreadsheet. A list of graphs (in graph6) will be exported along with selected invariants (numeric or booleans). Then the user can continue his analysis taking advantage of the features of the spreadsheet software.
 
 # Problems and Suggestions?
 If you have noticed any unexpected behavior (bug) or want to suggest an improvement to the Graph Filter, please post a new issue in the project. This way we can maintain a good organizational flow of the software development.
