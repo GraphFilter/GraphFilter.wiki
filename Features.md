@@ -112,6 +112,6 @@ If the file in which the graph is saved is a `.txt` or `.g6` file, the software 
 >These file types are not capable of storing more information because they are compact ways of saving graphs and can contain thousands of graphs.
 
 If the file in which the graph is saved is a `.gml` file, the software will save more detailed information such as the position of the nodes and edges, as well as their number.
->Because the `.gml` type is capable of storing more detailed information about the graph, it can only store a single graph.
+>Because the `.gml` type is capable of storing more detailed information about the graph, it can only store a single graph for each file.
 
 >>The `.json` type cannot save the graph because it is deprecated. We recommend that you [export](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#export-options) the file to a supported file format to perform operations such as saving to the graph.
