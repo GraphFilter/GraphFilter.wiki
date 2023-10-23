@@ -103,6 +103,8 @@ To delete files whether or not they contain a list of graphs, go to the [file tr
 
 >Remember that the tree only contains the file types supported by the program, so you can only delete files of the type `.txt`, `.gml`, `.g6` and `empty folders`.
 
+>>The `.json` type is deprecated, so you can't delete the plotted graph. To do this, we recommend exporting the file to a supported file. However, if you want to delete the entire file, the tree will be able to do so.
+
 # Save
 You can save the changes made to the plotted graph by clicking on the button with the image of a `diskette` found on the [toolbar](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#tool-bar).
 
@@ -111,3 +113,5 @@ If the file in which the graph is saved is a `.txt` or `.g6` file, the software 
 
 If the file in which the graph is saved is a `.gml` file, the software will save more detailed information such as the position of the nodes and edges, as well as their number.
 >Because the `.gml` type is capable of storing more detailed information about the graph, it can only store a single graph.
+
+>>The `.json` type cannot save the graph because it is deprecated. We recommend that you export the file to a supported file format to perform operations such as saving to the graph.
