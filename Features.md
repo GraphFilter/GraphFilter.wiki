@@ -96,10 +96,10 @@ If you want to delete a graph, you have two options: delete the current graph an
 
 To delete the plotted graph, click on the trash can in the [toolbar](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#tool-bar).
 
->If the graph is saved in a `.txt` or `.g6` file, it will delete the graph and rearrange the list.\
+>If the graph is part of a list of graphs (`.txt` or `.g6` file), then only the current graph will be deleted from this list and rearrange the list.
 >If the graph is saved in a `.gml` file, it will clear the graph information.
 
-To delete files whether or not they contain a list of graphs, go to the [file tree](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#tree-file) and right-click on the file you want to delete. Then click on the Delete option in the menu and click Yes in the confirmation window.
+To delete files whether or not they contain a list of graphs, go to the [file tree](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#tree-file) and right-click on the file you want to delete. Then click on the Delete option in the menu.
 
 >Remember that the tree only contains the file types supported by the program, so you can only delete files of the type `.txt`, `.gml`, `.g6` and empty folders.
 
