@@ -101,5 +101,13 @@ To delete the plotted graph, click on the trash can in the [toolbar](https://git
 
 To delete files whether or not they contain a list of graphs, go to the [file tree](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#tree-file) and right-click on the file you want to delete. Then click on the Delete option in the menu.
 
->Remember that the tree only contains the file types supported by the program, so you can only delete files of the type `.txt`, `.gml`, `.g6` and empty folders.
+>Remember that the tree only contains the file types supported by the program, so you can only delete files of the type `.txt`, `.gml`, `.g6` and `empty folders`.
 
+# Save
+You can save the changes made to the plotted graph by clicking on the button with the image of a `diskette` found on the [toolbar](https://github.com/GraphFilter/GraphFilter/wiki/User-Guide#tool-bar).
+
+If the file in which the graph is saved is a `.txt` or `.g6` file, the software will save information such as the number of nodes and edges.
+>These file types are not capable of storing more information because they are compact ways of saving graphs and can contain thousands of graphs.
+
+If the file in which the graph is saved is a `.gml` file, the software will save more detailed information such as the position of the nodes and edges, as well as their number.
+>Because the `.gml` type is capable of storing more detailed information about the graph, it can only store a single graph.
