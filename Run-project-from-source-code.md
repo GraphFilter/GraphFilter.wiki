@@ -2,7 +2,7 @@
 
 To run and edit the project **from the source**, be sure to have installed in your computer the following software:
 
-- [Python](https://www.python.org/downloads/)
+- [Python 3.10](https://www.python.org/downloads/release/python-3100/)
 - [Pip](https://pip.pypa.io/en/stable/installing/)
 - A code editor
 - [Git](https://git-scm.com/downloads) (optional)
