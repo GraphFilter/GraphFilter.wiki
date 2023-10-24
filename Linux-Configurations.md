@@ -22,7 +22,7 @@ source ./venv/bin/activate
 To build the project, PyInstaller will be required. You can use it directly from the virtual environment.
 
 ```bash
-pyinstaller --icon ./resources/icons/hexagon.png --add-data "./resources/data:resources/data" --add-data "./resources/icons:resources/icons" --collect-data pulp --onefile --clean --noconfirm --noconsole --name GraphFilter-x.x.x-linux app.py
+pyinstaller --icon ./resources/icons/hexagon.ico --add-data "./resources/fonts:resources/fonts" --add-data "./resources/gifs:resources/gifs" --add-data "./resources/icons:resources/icons" --add-data "./resources/images:resources/images" --add-data "./resources/logos:resources/logos" --onefile --clean --noconfirm --noconsole --name GraphFilter-x.x.x-linux app.py
 ```
 
 ## Create spec file
@@ -31,7 +31,7 @@ pyinstaller --icon ./resources/icons/hexagon.png --add-data "./resources/data:re
 Alternatively, it is possible to create the spec file, which is just replace `pyinstaller` for `pyi-makespec`, removing the `--clean` and `--noconfirm` options. 
 
 ```bash
-pyi-makespec --icon ./resources/icons/hexagon.png --add-data "./resources/data:resources/data" --add-data "./resources/icons:resources/icons" --collect-data pulp  --onefile --noconsole --name GraphFilter-x.x.x-linux app.py
+pyi-makespec --icon ./resources/icons/hexagon.ico --add-data "./resources/fonts:resources/fonts" --add-data "./resources/gifs:resources/gifs" --add-data "./resources/icons:resources/icons" --add-data "./resources/images:resources/images" --add-data "./resources/logos:resources/logos" --collect-data pulp --onefile --noconsole --name GraphFilter-x.x.x-linux app.py
 ```
 
 This will create an ```GraphFilter-x.x.x-linux.spec``` file.
@@ -55,4 +55,13 @@ To run the program, from the folder you downloaded the executable, you just need
 ./GraphFilter
 ```
 
+> **Note**
+> In some cases, you need to run the following commands:
+> ```bash
+> sudo apt-get install libxcb-xinerama0
+> ```
+> ```bash
+> sudo apt-get install libxkbcommon-x11-0 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-randr0 libxcb-render-util0 libxcb-
+>xinerama0 libxcb-xfixes0 libegl1-mesa
+> ```
 or double click the file.
