@@ -5,7 +5,7 @@ Inside the project directory, create a virtual environment (venv)
 At the ```cmd```, at the project's root directory, type:
 
 ```bash
-python -m venv .\venv
+python -m venv venv
 ```
 
 After that you should see a venv directory.
