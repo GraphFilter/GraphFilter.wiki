@@ -56,7 +56,7 @@ To run the program, from the folder you downloaded the executable, you just need
 ```
 
 > **Note**
-> In some cases, you need to run the following commands:
+> In ubuntu, you need to run the following commands (see this [link](https://github.com/biolab/orange3/issues/5974)):
 > ```bash
 > sudo apt-get install libxcb-xinerama0
 > ```
